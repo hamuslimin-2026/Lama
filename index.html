@@ -1222,7 +1222,9 @@ function markahView() {
   } else {
     panel = mm ? matchEntryHTML(p, mm) : scoreHTML(p, false);
   }
-  return `${errorHTML()}${acaraSelect('acaraSel')}
+  return `${errorHTML()}
+    <div class="row" style="margin-bottom:8px"><span class="muted">Log masuk: ${esc(auth.currentUser ? (auth.currentUser.email || '') : '')}</span><button class="btn small ghost" id="btnAdminLogout" style="margin:0">Log keluar</button></div>
+    ${acaraSelect('acaraSel')}
     <div class="card" style="margin-top:10px">
       <label for="mkPeserta">Peserta</label>
       <select id="mkPeserta">${list.map(x => `<option value="${x.id}" ${x.id === markahPid ? 'selected' : ''}>${esc(x.name)}${x.group ? ' · ' + esc(x.group) : ''}</option>`).join('')}</select>
