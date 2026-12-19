@@ -1,0 +1,2131 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KING OF 18M PANGLIMA HITAM 2.0 · Pusingan Kelayakan</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e0d0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Qurtubi Archer">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f1b2d;--navy2:#1c2b42;--ink:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#f3f4f6;--card:#ffffff;--gold:#b08a2e;--gold-l:#f6efdb;--green:#15803d;--green-l:#e7f5ec;--red:#b91c1c;--red-l:#fbeaea;--radius:12px}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;line-height:1.5;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;padding-bottom:70px}
+h1,h2,h3{margin:0}
+main{padding:20px 16px;max-width:1100px;margin:0 auto}
+/* Pengepala */
+.banner{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:30px 20px 26px;text-align:center;border-bottom:3px solid var(--gold)}
+.banner .k{font-size:11px;letter-spacing:.24em;color:#d6b25e;font-weight:600}
+.banner h1{font-size:26px;font-weight:700;letter-spacing:.01em;margin:8px 0 6px;line-height:1.2}
+.banner .s{font-size:13px;color:#c9d2e0}
+.bn-l,.bn-r{position:absolute;top:50%;width:56px;height:56px;transform:translateY(-50%);opacity:.45}
+.bn-l{left:16px}
+.bn-r{right:16px;transform:translateY(-50%) scaleX(-1)}
+.bn-l svg,.bn-r svg{width:100%;height:100%;display:block}
+/* Bar atas dan laci menu */
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);padding:10px 16px;border-bottom:1px solid var(--line)}
+.hamb{width:40px;height:40px;background:#fff;border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:0;cursor:pointer}
+.hamb span{display:block;width:18px;height:2px;background:var(--navy);border-radius:2px}
+.tb-title{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--navy)}
+.drawer-bg{position:fixed;inset:0;background:rgba(15,27,45,.45);z-index:25;display:none}
+.drawer-bg.show{display:block}
+nav#tabs{position:fixed;top:0;left:0;bottom:0;width:280px;max-width:84%;background:#fff;transform:translateX(-105%);transition:transform .25s ease;z-index:30;display:flex;flex-direction:column;padding:12px 0 20px;box-shadow:4px 0 24px rgba(0,0,0,.18)}
+nav#tabs.open{transform:translateX(0)}
+nav#tabs .dh{font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--muted);padding:12px 20px 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+nav#tabs button{text-align:left;padding:13px 20px;border:0;background:none;font:inherit;font-size:15px;color:var(--ink);border-left:3px solid transparent;cursor:pointer}
+nav#tabs button[aria-selected=true]{background:#f1f5f9;border-left-color:var(--gold);font-weight:600}
+/* Kad, tajuk dan borang */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.title{font-size:15px;font-weight:600;margin:0 0 8px;color:var(--navy)}
+label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin:12px 0 6px;letter-spacing:.02em}
+input[type=text],input[type=password],input[type=email],input[type=file],select{font:inherit;font-size:14px;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;background:#fff;width:100%;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,27,45,.12)}
+.btn{display:block;width:100%;margin-top:12px;padding:11px 16px;font:inherit;font-size:14px;font-weight:600;text-align:center;border-radius:8px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;box-sizing:border-box;text-decoration:none}
+.btn:hover{opacity:.92}
+.btn.ghost{background:#fff;color:var(--navy);border-color:#d1d5db}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn.danger{background:#fff;color:var(--red);border-color:#f0c4c4}
+.btn.small{display:inline-block;width:auto;padding:6px 12px;margin:0;font-size:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+label.btn{margin-top:12px}
+.msg{font-size:12px;color:var(--muted);margin-top:8px;min-height:16px}
+.err{background:var(--red-l);color:var(--red);border:1px solid #f3caca;border-radius:8px;padding:10px 12px;margin-bottom:14px;font-size:13px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.muted{color:var(--muted);font-size:12px}
+.hint{font-size:12px;color:var(--muted);margin:12px 2px}
+.big{font-size:30px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;color:var(--navy)}
+.pill{display:inline-block;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:#eef2f7;color:var(--navy);letter-spacing:.02em}
+.livepill{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--red);border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+.ldot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:middle;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,28,28,.55)}70%{box-shadow:0 0 0 8px rgba(185,28,28,0)}100%{box-shadow:0 0 0 0 rgba(185,28,28,0)}}
+/* Chip dan segmen */
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px}
+.chip{flex:0 0 auto;padding:7px 12px;border:1px solid #d1d5db;border-radius:999px;background:#fff;font:inherit;font-size:12px;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip:disabled{opacity:.4;cursor:not-allowed}
+.seg{display:flex;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;margin-bottom:12px;background:#fff}
+.seg button{flex:1;padding:9px;border:0;background:#fff;font:inherit;font-size:13px;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+/* Markah */
+.slots{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0}
+.slots.s3{grid-template-columns:repeat(3,1fr);max-width:300px}
+.slot{aspect-ratio:1;border:1px solid #d1d5db;border-radius:8px;background:#fff;font:inherit;font-size:20px;font-weight:600;color:var(--ink);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.slot.sel{border:2px solid var(--navy);box-shadow:0 0 0 3px rgba(15,27,45,.1)}
+.slot.x{color:var(--gold)}
+.slot:disabled{opacity:.5}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.keys button{padding:14px 0;font:inherit;font-size:18px;font-weight:600;border:1px solid #d1d5db;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.keys button:active{background:#f1f5f9}
+.keys button[data-key=M]{color:var(--muted);font-weight:500}
+.keys button:disabled{opacity:.4}
+.mcell{font:inherit;font-size:12px;min-width:32px;padding:4px 0;margin-right:4px;border:1px solid #d1d5db;border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}
+/* Jadual */
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);background:#fafafa}
+td{padding:10px 8px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.rank{width:56px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+tr.cut td{border-bottom:2px solid var(--gold)}
+tr.out td{color:var(--muted)}
+.mv{font-size:11px;margin-left:4px}
+.up{color:var(--green)}
+.down{color:var(--red)}
+.pg{display:inline-flex;gap:3px;flex-wrap:wrap}
+.pg i{width:9px;height:9px;border-radius:2px;background:#e5e7eb;display:inline-block}
+.pg i.on{background:var(--green)}
+.lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lrow:last-child{border-bottom:0}
+/* Poster dan gambar */
+.poster-img{display:block;width:auto;height:auto;max-width:100%;margin:0 auto 16px}
+.poster{padding:24px;border:1px dashed #cbd5e1;border-radius:var(--radius);text-align:center;color:var(--muted);margin-bottom:14px;font-size:13px}
+.thumb{width:auto;max-width:100%;height:auto;display:block;margin:6px auto;border-radius:8px}
+/* Bracket */
+.bk-wrap{overflow-x:auto;padding-bottom:8px}
+.bk{position:relative}
+.bk svg{position:absolute;left:0;top:0;pointer-events:none}
+.bk-box{position:absolute;background:#fff;border:1px solid #d1d5db;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+.bk-row{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;height:31px;padding:0 10px;border:0;border-bottom:1px solid var(--line);background:#fff;font:inherit;font-size:12px;color:var(--ink);text-align:left;cursor:pointer}
+.bk-row:last-child{border-bottom:0}
+.bk-row:disabled{cursor:default}
+.bk-row.tbd{color:var(--muted);font-style:italic}
+.bk-row.won{background:var(--gold-l);font-weight:600}
+.bk-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bk-lbl{position:absolute;top:0;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--navy)}
+.round-h{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--navy);margin:18px 0 8px;text-transform:uppercase}
+.match{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:8px;overflow:hidden}
+.team{display:block;width:100%;text-align:left;padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:#fff;font:inherit;font-size:14px;color:var(--ink)}
+.team.won{background:var(--gold-l);font-weight:600}
+.team.tbd{color:var(--muted);font-style:italic}
+/* Lane scorecard */
+.sc{background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:var(--radius);padding:16px;margin-bottom:14px}
+.sc-seed{border-left-color:var(--gold)}
+.sc-head{display:flex;align-items:center;gap:14px}
+.sc-rank{font-size:28px;font-weight:700;color:var(--navy);min-width:44px;text-align:center;line-height:1;font-variant-numeric:tabular-nums}
+.sc-name{flex:1;min-width:0}
+.sc-n{font-size:16px;font-weight:600}
+.sc-tot{text-align:right}
+.sc-ends{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px}
+.sc-end{border:1px solid var(--line);border-radius:8px;padding:6px 4px;background:#fafafa;text-align:center}
+.sc-end.done{border-color:var(--green);background:var(--green-l)}
+.sc-no{font-size:10px;color:var(--muted);font-weight:600;letter-spacing:.06em}
+.sc-arrows{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:4px 0}
+.sc-a{font-size:11px;font-weight:600;border:1px solid var(--line);border-radius:4px;background:#fff;padding:2px 0;line-height:1.3}
+.sc-a.x7{background:var(--gold);color:#fff;border-color:var(--gold)}
+.sc-sum{font-size:11px;font-weight:600;color:var(--green)}
+/* Kaki halaman dan WhatsApp */
+.foot{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;align-items:center;gap:12px;padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);box-shadow:0 -1px 3px rgba(0,0,0,.05)}
+.foot span{flex:1;text-align:center;font-size:12px;font-weight:600;color:var(--navy);letter-spacing:.02em}
+.wa{width:30px;height:30px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;flex:0 0 auto;text-decoration:none}
+.wa svg{width:18px;height:18px}
+.wa:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* Cetakan rasmi (PDF) */
+.print-only{display:none}
+.pr-head{display:flex;gap:16px;align-items:center;border-bottom:2px solid var(--navy);padding-bottom:12px;margin-bottom:14px}
+.pr-logo{width:86px;height:86px;object-fit:contain;flex:0 0 auto}
+.pr-title{font-size:18px;font-weight:700;color:var(--navy)}
+.pr-sub{font-size:12px;color:#374151}
+.pr-foot{margin-top:16px;font-size:10px;color:#6b7280}
+@media print{
+  /* Sembunyikan semua kecuali senarai rasmi, termasuk lencana 'Powered by Netlify' */
+  body > *:not(#cetak){display:none!important}
+  [id*="netlify" i],[class*="netlify" i]{display:none!important}
+  .noprint{display:none!important}
+  .print-only{display:block}
+  body{background:#fff;padding:0}
+  .print-only table th,.print-only table td{font-size:11px;padding:6px 6px}
+}
+.grid-filter{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;align-items:center;margin-bottom:10px}
+.grid-filter label{margin:0}
+.grid-filter select,.grid-filter input{width:100%}
+[hidden]{display:none!important}
+</style>
+
+<!-- Firebase (SDK compat) -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+<body>
+<div class="banner noprint">
+  <div class="bn-l"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 6 Q92 50 30 94" fill="none" stroke="#c99a2e" stroke-width="4" stroke-linecap="round"/><line x1="30" y1="6" x2="30" y2="94" stroke="#f3eee2" stroke-width="1.5" opacity=".8"/><line x1="26" y1="50" x2="92" y2="50" stroke="#c99a2e" stroke-width="3"/><polygon points="96,50 84,44 84,56" fill="#f3eee2"/><polygon points="26,50 14,42 18,50 14,58" fill="#c99a2e"/></svg></div><div class="bn-r"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 6 Q92 50 30 94" fill="none" stroke="#c99a2e" stroke-width="4" stroke-linecap="round"/><line x1="30" y1="6" x2="30" y2="94" stroke="#f3eee2" stroke-width="1.5" opacity=".8"/><line x1="26" y1="50" x2="92" y2="50" stroke="#c99a2e" stroke-width="3"/><polygon points="96,50 84,44 84,56" fill="#f3eee2"/><polygon points="26,50 14,42 18,50 14,58" fill="#c99a2e"/></svg></div>
+  <div class="k">PUSINGAN KELAYAKAN</div>
+  <h1>KING OF 18M<br>PANGLIMA HITAM 2.0</h1>
+  <div class="s">Kedudukan langsung · 40 peserta setiap acara · 16 terbaik ke pusingan seterusnya</div>
+</div>
+<header class="topbar noprint">
+  <button id="menuBtn" class="hamb" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="tb-title">KELAYAKAN MEMANAH</div>
+</header>
+<div class="drawer-bg noprint" id="drawerBg"></div>
+<nav id="tabs" class="noprint">
+  <div class="dh">MENU</div>
+  <button data-tab="papan">Live Result</button>
+  <button data-tab="scorecard">Lane Scorecard</button>
+  <button data-tab="jadual">Pusingan Penyingkiran</button>
+  <button data-tab="peserta">Peserta</button>
+  <button data-tab="markah" hidden>Isi Markah</button>
+  <button data-tab="admin">Admin</button>
+</nav>
+<main id="app" class="noprint"></main>
+<footer class="foot noprint"><a class="wa" href="https://wa.me/60198877714?text=Assalamualaikum%2C%20saya%20nak%20buat%20aplikasi.%20Idea%20saya%3A%20" target="_blank" rel="noopener" aria-label="Hubungi WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#fff" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.9 9.9 0 0 0 12.04 2zm0 18.15h-.01a8.22 8.22 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.55.12-.16.25-.63.81-.77.97-.14.17-.29.19-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.37 1 2.54.12.17 1.74 2.66 4.21 3.73.59.25 1.04.4 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg></a><span>Empowered by Qtouch Creative Solution</span></footer>
+<div class="print-only" id="cetak"></div>
+
+<script>
+// ================= KONFIGURASI =================
+const firebaseConfig = {
+  apiKey: "AIzaSyCexK0dy1doJ8mAR9FQhKfyPBMju0hHiK0",
+  authDomain: "kingofpanglima-82678.firebaseapp.com",
+  projectId: "kingofpanglima-82678",
+  storageBucket: "kingofpanglima-82678.firebasestorage.app",
+  messagingSenderId: "1014832601966",
+  appId: "1:1014832601966:web:6f9d912ce55e5ffbf47f7f"
+};
+
+const ACARA = ['Recurve','Compound','Barebow','Traditional'];
+const MAX_PER_ACARA = 40, GROUPS = 8, GSIZE = 5, ENDS = 10, ARROWS = 6, FLAT = 60, TOP = 16;
+const KEYS = ['7','6','5','4','3','2','1','M'];
+const R16 = [[1,16],[3,14],[5,12],[7,10],[8,9],[6,11],[4,13],[2,15]];
+const QF_FEED = [[0,1],[2,3],[4,5],[6,7]];
+const SF_FEED = [[0,1],[2,3]];
+const ROUNDS = [{key:'r16',label:'16 Terbaik',n:8},{key:'qf',label:'8 Terbaik',n:4},{key:'sf',label:'4 Terbaik',n:2},{key:'f',label:'Final',n:1}];
+const ROUNDS_ALL = [...ROUNDS, {key:'tp', label:'Perebutan Tempat 3 & 4', n:1}];
+
+// ---- Data ujian (untuk Admin sahaja) ----
+const DEMO_NAMES = ['Ahmad Fauzi','Azman Lee','Bakri Hamid','Chong Wei','Danial Razak','Effendi Ali','Faizal Omar','Ghazali Ahmad','Hafiz Rosli','Ikmal Nasir','Jamil Daud','Khairul Anwar','Lokman Hakim','Mazlan Yusof','Nazri Idris','Osman Taib','Pauzi Hassan','Qasim Malik','Razak Ismail','Shamsul Bahari','Taufik Amin','Usman Jaafar','Valentine Jimmy','Wan Azlan','Yusri Kassim','Zainal Abidin','Adam Rahim','Borhan Sulaiman','Wahid Daud','Daniel Ong','Edrick Tan','Fadhil Musa','Gunalan Raj','Haziq Salleh','Irfan Zakaria','Jefri Sani','Kamarudin Ong','Luqman Yahya','Mohd Nizam','Noor Hisham'];
+// Skor rawak, berpusat sekitar 5, dengan sedikit M (0)
+const randScore = () => Math.random() < 0.03 ? 0 : Math.min(7, Math.max(1, Math.round(5 + (Math.random() + Math.random() - 1) * 4)));
+
+// ================= FIREBASE =================
+firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+const fdb = firebase.firestore();
+const COL = {
+  players: fdb.collection('players'),
+  bracket: fdb.collection('bracket'),
+  settings: fdb.collection('settings'),
+  photos: fdb.collection('photos'),
+  matches: fdb.collection('matches'),
+  admins: fdb.collection('admins'),
+  logs: fdb.collection('logs')
+};
+let adminUnsub = null;
+let adminRole = null;
+const TS = () => firebase.firestore.FieldValue.serverTimestamp();
+
+// ================= KEADAAN =================
+let players = [], brackets = {}, matches = {}, poster = null, playersLoaded = false;
+let mState = {mid: null, e: 0, vals: [], dirty: false};
+let adminMid = null;
+let ringkasPid = null;
+let evtDoc = {}, logo = null;
+let gateHash = null, gateTries = 0, gateLock = 0;
+function gateOk() {
+  if (!gateHash) return true;
+  try { return localStorage.getItem('kelayakan_gate') === gateHash; } catch (e) { return false; }
+}
+const evt = () => ({title: 'KING OF 18M PANGLIMA HITAM 2.0 · Pusingan Kelayakan', tarikh: '', tempat: '', anjuran: '', ...evtDoc});
+let adminOk = false, errMsg = '', errTimer = null, pendingRender = false;
+let tab = 'papan', board = 'semua', acara = 'Recurve';
+function routeFromHash() {
+  const h = location.hash.replace('#', '');
+  if (h === 'admin' || h === 'peserta') tab = h;
+  else if (tab === 'admin' || tab === 'peserta') tab = 'papan';
+}
+let me = null;
+try { me = localStorage.getItem('kelayakan_me'); } catch (e) {}
+let adminPick = null, endIdx = 0, slotIdx = 0;
+let pState = {pid: null, e: -1, vals: Array(ARROWS).fill(null), dirty: false, photo: null};
+const photoCache = {};
+let prevRank = {};
+
+// ================= UTILITI =================
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const label = v => v === null || v === undefined ? '–' : v === 0 ? 'M' : String(v);
+const byId = id => players.find(p => p.id === id);
+const sentOf = p => p.sent || Array(ENDS).fill(false);
+const endsOf = p => {
+  const f = p.ends || [];
+  return Array.from({length: ENDS}, (_, e) => Array.from({length: ARROWS}, (_, j) => f[e*ARROWS + j] ?? null));
+};
+const endTotal = e => e.reduce((s, v) => s + (v ?? 0), 0);
+// End terbuka pertama: End mesti diisi dan dihantar secara berurutan (1, 2, 3...)
+const openEnd = sent => { const i = sent.findIndex(x => !x); return i < 0 ? sent.length - 1 : i; };
+const countAcara = a => players.filter(p => p.acara === a).length;
+// No. Badan: nombor 1–5 dan huruf A–H (contoh 1A, 3C, 5H). 40 kombinasi setiap acara.
+const BADGES = [];
+for (let n = 1; n <= 5; n++) for (const L of 'ABCDEFGH') BADGES.push(n + L);
+const takenBadge = (a, ex) => new Set(players.filter(p => p.acara === a && p.id !== ex).map(p => p.group));
+const freeBadges = (a, ex) => { const t = takenBadge(a, ex); return BADGES.filter(b => !t.has(b)); };
+const nextGroup = a => freeBadges(a)[0] || null;
+// Statistik satu End: mod anak panah (arrow) atau mod jumlah ringkas (total)
+function lockedArrow(p, e) {
+  const st = endStats(p, e);
+  return !!sentOf(p)[e];
+}
+function endStats(p, e) {
+  const arr = endsOf(p)[e];
+  if (arr.every(v => v !== null)) return {t: endTotal(arr), s7: arr.filter(v => v === 7).length, mode: 'arrow'};
+  const et = (p.endTotals || [])[e];
+  if (et !== null && et !== undefined) return {t: et, s7: (p.endSevens || [])[e] ?? 0, mode: 'total'};
+  return null;
+}
+function totals(p) {
+  let t = 0, s7 = 0, done = 0;
+  for (let e = 0; e < ENDS; e++) {
+    const st = endStats(p, e);
+    if (st) { t += st.t; s7 += st.s7; done++; }
+  }
+  return {t, s7, done};
+}
+function ranking(a) {
+  const list = players.filter(p => p.acara === a).map(p => ({p, ...totals(p)}))
+    .sort((x, y) => (y.t - x.t) || (y.s7 - x.s7) || x.p.name.localeCompare(y.p.name));
+  let rk = 0;
+  list.forEach((r, i) => {
+    if (i === 0 || r.t !== list[i-1].t || r.s7 !== list[i-1].s7) rk = i + 1;
+    r.rank = rk;
+  });
+  return list;
+}
+async function hashGate(pw) {
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('gate:' + pw));
+  return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+async function hashPin(id, pin) {
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(id + ':' + pin));
+  return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function showErr(msg) {
+  errMsg = msg;
+  clearTimeout(errTimer);
+  errTimer = setTimeout(() => { errMsg = ''; safeRender(); }, 9000);
+  safeRender();
+}
+function compressImage(file, max, quality, cb) {
+  const reader = new FileReader();
+  reader.onload = () => {
+    const img = new Image();
+    img.onload = () => {
+      const sc = Math.min(1, max / Math.max(img.width, img.height));
+      const c = document.createElement('canvas');
+      c.width = Math.round(img.width * sc);
+      c.height = Math.round(img.height * sc);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      cb(c.toDataURL('image/jpeg', quality));
+    };
+    img.src = reader.result;
+  };
+  reader.readAsDataURL(file);
+}
+function getPhoto(pid, e) {
+  const key = pid + '_' + e;
+  if (key in photoCache) return photoCache[key] || null;
+  photoCache[key] = null;
+  COL.photos.doc(key).get()
+    .then(d => { photoCache[key] = d.exists ? d.data().data : ''; safeRender(); })
+    .catch(() => { delete photoCache[key]; });
+  return null;
+}
+
+// ================= SHOOTOFF KEDUDUKAN KE-16 =================
+// Seri pada kedudukan ke-16 (jumlah dan Jumlah 7 sama): 1 anak panah setiap peserta yang seri.
+const soData = a => matches['so_' + a] || {};
+function soVal(a, pid) { const v = (soData(a).scores || {})[pid]; return v === undefined || v === null ? null : v; }
+function cutInfo(a) {
+  const list = ranking(a);
+  if (list.length < TOP) return {need: false, tied: [], spots: 0};
+  const cut = list[TOP - 1];
+  const tied = list.filter(r => r.t === cut.t && r.s7 === cut.s7);
+  const above = list.filter(r => r.t > cut.t || (r.t === cut.t && r.s7 > cut.s7)).length;
+  const spots = TOP - above;
+  return {need: tied.length > spots, tied, spots};
+}
+function shootoffStatus(a) {
+  const info = cutInfo(a);
+  if (!info.need) return {ok: true, msg: ''};
+  const missing = info.tied.filter(r => soVal(a, r.p.id) === null);
+  if (missing.length) return {ok: false, msg: 'Shootoff belum lengkap: ' + missing.map(r => r.p.name).join(', ')};
+  const sorted = info.tied.slice().sort((x, y) => soVal(a, y.p.id) - soVal(a, x.p.id));
+  const vb = soVal(a, sorted[info.spots - 1].p.id), vn = soVal(a, sorted[info.spots].p.id);
+  if (vb === vn && !soData(a).pick) return {ok: false, msg: 'Seri shootoff: admin perlu pilih pemenang.'};
+  return {ok: true, msg: ''};
+}
+// Susunan benih: jumlah, Jumlah 7, kemudian shootoff, kemudian pilihan admin
+function seedList(a) {
+  const pick = soData(a).pick || null;
+  return ranking(a).sort((x, y) =>
+    (y.t - x.t) || (y.s7 - x.s7) ||
+    ((soVal(a, y.p.id) ?? -1) - (soVal(a, x.p.id) ?? -1)) ||
+    ((y.p.id === pick) - (x.p.id === pick)));
+}
+function shootoffPanel(p) {
+  const info = cutInfo(p.acara);
+  if (!info.need || brk(p.acara).seeds || !info.tied.some(r => r.p.id === p.id)) return '';
+  const v = soVal(p.acara, p.id);
+  if (v !== null) {
+    return `<div class="card"><div class="title">Shootoff kedudukan ke-16</div>
+      <p class="muted">Anda sudah hantar <b>${label(v)}</b>. Menunggu keputusan admin.</p></div>`;
+  }
+  return `<div class="card" style="border-color:var(--gold)"><div class="title">Shootoff kedudukan ke-16</div>
+    <p class="muted">Anda seri dengan peserta lain pada kedudukan ke-16. Hantar 1 anak panah. Markah tertinggi layak.</p>
+    <div class="keys">${KEYS.map(k => `<button data-so="${k}">${k}</button>`).join('')}</div></div>`;
+}
+function shootoffAdminHTML(a) {
+  const info = cutInfo(a);
+  if (!info.need) return '';
+  const pick = soData(a).pick || '';
+  return `<div class="muted" style="margin:8px 0">Shootoff kedudukan ke-16 (${info.spots} tempat, ${info.tied.length} peserta seri):</div>
+    <table>${info.tied.map(r => `<tr><td>${esc(r.p.name)}</td><td class="num">${label(soVal(a, r.p.id))}</td></tr>`).join('')}</table>
+    <label for="sopick">Pemenang seri (jika nilai sama)</label>
+    <select id="sopick" data-sopick="1"><option value="">– tiada –</option>${info.tied.map(r => `<option value="${r.p.id}" ${pick === r.p.id ? 'selected' : ''}>${esc(r.p.name)}</option>`).join('')}</select>
+    <button class="btn small danger" id="btnSoReset" style="margin-top:8px">Reset shootoff</button>`;
+}
+// Kalah separuh akhir (untuk perebutan tempat 3 & 4)
+function loserOf(mid, a) {
+  const t = teams(mid, a), w = winner(mid, a);
+  return w ? (t.find(x => x && x !== w) || null) : null;
+}
+
+// ================= BRACKET =================
+const brk = a => {
+  const b = brackets[a] || {};
+  return {seeds: b.seeds || null, win: b.win || {}, time: b.time || {}};
+};
+function teams(mid, a) {
+  const b = brk(a);
+  if (!b.seeds) return [null, null];
+  const [r, s] = mid.split('-'), i = +s;
+  if (r === 'r16') return [b.seeds[R16[i][0] - 1], b.seeds[R16[i][1] - 1]];
+  if (r === 'qf') return QF_FEED[i].map(j => winner('r16-' + j, a));
+  if (r === 'sf') return SF_FEED[i].map(j => winner('qf-' + j, a));
+  if (r === 'tp') return [loserOf('sf-0', a), loserOf('sf-1', a)];
+  return [winner('sf-0', a), winner('sf-1', a)];
+}
+function winner(mid, a) {
+  const t = teams(mid, a);
+  if (!t[0] || !t[1]) return null;
+  const auto = autoWinner(mid, a, t);
+  if (auto) return auto;
+  const w = brk(a).win[mid];
+  return w && t.includes(w) ? w : null;
+}
+const nameOf = id => { const p = byId(id); return p ? p.name : '(peserta tidak dijumpai)'; };
+
+// ================= MARKAH =================
+function syncP(p) {
+  if (pState.pid !== p.id || pState.e !== endIdx) {
+    pState = {pid: p.id, e: endIdx, vals: Array(ARROWS).fill(null), dirty: false, photo: null};
+  }
+  if (!pState.dirty) pState.vals = endsOf(p)[endIdx].slice();
+}
+function advanceP() {
+  const v = pState.vals;
+  // Jika End sudah penuh, kekal di End ini sehingga pemanah tekan Hantar
+  if (v.every(x => x !== null)) return;
+  for (let k = 1; k < ARROWS; k++) {
+    const j = (slotIdx + k) % ARROWS;
+    if (v[j] === null) { slotIdx = j; return; }
+  }
+}
+function scoreHTML(p, admin) {
+  const sent = sentOf(p);
+  if (!admin) { const fo = openEnd(sent); if (endIdx > fo) endIdx = fo; }
+  const locked = !admin && (lockedArrow(p, endIdx) || !!brk(p.acara).seeds);
+  let vals;
+  if (admin) {
+    vals = endsOf(p)[endIdx];
+  } else {
+    syncP(p);
+    vals = pState.vals;
+  }
+  const tot = totals(p);
+  const complete = vals.every(v => v !== null);
+  const photo = admin ? getPhoto(p.id, endIdx) : (pState.photo || (locked ? getPhoto(p.id, endIdx) : null));
+  const endNo = endIdx + 1;
+
+  return `
+    <div class="card">
+      <div class="row"><strong>${esc(p.name)}</strong><span class="pill">${esc(p.acara)} · No. Badan ${p.group || '-'}</span></div>
+      <div class="chips">
+        ${endsOf(p).map((x, i) => `<button class="chip" data-end="${i}" ${!admin && i > openEnd(sent) ? 'disabled' : ''} aria-pressed="${i === endIdx}">End ${i+1}${sent[i] ? ' ✓' : ''} · ${endTotal(x)}</button>`).join('')}
+      </div>
+      <div class="slots">
+        ${vals.map((v, j) => `<button class="slot ${j === slotIdx ? 'sel' : ''}" data-slot="${j}" ${locked ? 'disabled' : ''}>${label(v)}</button>`).join('')}
+      </div>
+      <div class="keys">${KEYS.map(k => `<button data-key="${k}" ${locked ? 'disabled' : ''}>${k}</button>`).join('')}</div>
+      <div class="row" style="margin-top:10px">
+        <button class="chip" data-clear="1" ${locked ? 'disabled' : ''}>Padam anak panah</button>
+        <span class="muted">End ini: ${endTotal(vals)} mata</span>
+      </div>
+      ${!admin ? `<button class="btn gold" id="btnHantar" ${locked || !complete ? 'disabled' : ''}>${locked ? (sent[endIdx] ? `End ${endNo} sudah dihantar` : 'Kelayakan ditutup') : `Hantar End ${endNo}`}</button>
+        <div class="muted" style="margin-top:6px">${locked ? '' : complete ? 'Markah belum dihantar selagi anda tidak tekan Hantar.' : 'Isi 6 anak panah sebelum menghantar.'}</div>` : ''}
+      <div style="margin-top:12px">
+        ${photo ? `<img class="thumb" src="${photo}" alt="Gambar sasaran End ${endNo}">` : ''}
+        ${!locked || admin ? `
+          <div class="row" style="margin-top:8px">
+            <label class="btn small ghost" for="cam" style="display:inline-block;margin:0">📷 ${photo ? 'Ganti gambar' : 'Ambil gambar sasaran'}</label>
+            ${admin && photo ? `<button class="btn small danger" data-photo-del="1">Padam gambar</button>` : ''}
+          </div>
+          <input id="cam" type="file" accept="image/*" capture="environment" hidden>` : ''}
+        ${!admin && pState.photo ? `<div class="muted" style="margin-top:6px">Gambar akan dihantar bersama End ini.</div>` : ''}
+      </div>
+    </div>
+    <div class="card">
+      <div class="row" style="align-items:flex-end">
+        <div><div class="muted">Jumlah</div><div class="big">${tot.t}</div></div>
+        <div style="text-align:right"><div class="muted">Jumlah 7</div><div class="big">${tot.s7}</div></div>
+      </div>
+      <div class="muted" style="margin-top:8px">${tot.done} daripada ${ENDS} End siap</div>
+    </div>`;
+}
+
+// ================= PAPARAN =================
+function acaraSelect(id) {
+  return `<select id="${id}" aria-label="Acara">${ACARA.map(a => `<option ${a === acara ? 'selected' : ''}>${a}</option>`).join('')}</select>`;
+}
+function posterHTML() {
+  return poster
+    ? `<img class="poster-img" src="${poster}" alt="Poster event">`
+    : `<div class="poster">Poster akan dimuat naik oleh admin</div>`;
+}
+function errorHTML() { return errMsg ? `<div class="err">${esc(errMsg)}</div>` : ''; }
+
+// Notifikasi status peserta selepas seeding dikunci
+// Mesej pencapaian peserta (ikut pusingan paling jauh yang dicapai)
+function achievement(a, pid) {
+  if (winner('f-0', a) === pid) return {msg: 'TAHNIAH KING PANGLIMA HITAM 2.0!!!'};
+  if (teams('f-0', a).includes(pid)) return {msg: 'Tahniah Anda Mara Ke Final'};
+  if (teams('tp-0', a).includes(pid)) return {msg: 'Tahniah Anda Mara ke 3 dan 4'};
+  for (let i = 0; i < 4; i++) if (winner('qf-' + i, a) === pid) return {msg: 'Tahniah Anda Mara Ke Best 4'};
+  for (let i = 0; i < 8; i++) if (winner('r16-' + i, a) === pid) return {msg: 'Tahniah Anda Mara Ke Best 8'};
+  return {msg: 'Tahniah Anda Mara Best 16'};
+}
+
+// Notifikasi status peserta selepas seeding dikunci
+function statusBanner(p) {
+  const a = p.acara, b = brk(a);
+  if (!b.seeds) return '';
+  const seedNo = b.seeds.indexOf(p.id);
+  if (seedNo < 0) {
+    return `<div class="card"><div class="title">Pusingan kelayakan ditutup</div>
+      <p class="muted">Anda tidak layak ke 16 terbaik untuk ${esc(a)}. Terima kasih kerana menyertai.</p></div>`;
+  }
+  const card = (title, body, gold) => `<div class="card"${gold ? ' style="border-color:var(--gold)"' : ''}>
+    <div class="title">${title}</div><p class="muted">${body}</p></div>`;
+  // Peringkat terakhir peserta dalam bracket (susunan: 16 terbaik → 8 → 4 → tempat 3&4 / final)
+  const order = ROUNDS_ALL.flatMap(rd => Array.from({length: rd.n}, (_, i) => `${rd.key}-${i}`));
+  const mids = order.filter(m => teams(m, a).includes(p.id));
+  const last = mids[mids.length - 1] || 'r16-0';
+  const w = winner(last, a);
+  const lost = !!w && w !== p.id;
+  const key = last.split('-')[0];
+  if (key === 'r16') {
+    if (lost) return card('Tersingkir', `Anda tersingkir pada pusingan 16 terbaik (seeding ${seedNo + 1}).`);
+    return card('Tahniah Anda Mara Best 16', `Seeding ${seedNo + 1} dalam ${esc(a)}. Isi markah perlawanan anda di bawah.`, true);
+  }
+  if (key === 'qf') {
+    if (lost) return card('Tersingkir', 'Anda tersingkir pada pusingan 8 terbaik.');
+    return card('Tahniah Anda Mara Ke Best 8', `Isi markah perlawanan anda di bawah.`, true);
+  }
+  if (key === 'sf') {
+    if (lost) return card('Tersingkir', 'Anda tersingkir pada pusingan 4 terbaik.');
+    return card('Tahniah Anda Mara Ke Best 4', 'Isi markah perlawanan anda di bawah.', true);
+  }
+  if (key === 'f') {
+    if (w === p.id) return `<div class="card" style="border-color:var(--gold)"><div class="title">TAHNIAH TAHNIAH TAHNIAH!!!</div><p class="muted"><b>ANDA KING PANGLIMA HITAM 2.0</b></p></div>`;
+    if (lost) return card('Tersingkir', 'Anda tewas di Final.');
+    return card('Tahniah Anda Mara Ke Final', 'Isi markah perlawanan Final anda di bawah.', true);
+  }
+  if (key === 'tp') {
+    if (w) return card(w === p.id ? 'Tahniah! Tempat ke-3' : 'Tempat ke-4', `Perebutan tempat 3 dan 4 ${esc(a)} telah tamat.`);
+    return card('Tahniah Anda Mara Ke Pemilihan 3 dan 4', 'Isi markah perebutan tempat 3 dan 4 anda di bawah.', true);
+  }
+  return '';
+}
+
+function gateHTML() {
+  const wait = Math.max(0, Math.ceil((gateLock - Date.now()) / 1000));
+  return `${errorHTML()}${posterHTML()}
+    <div class="card">
+      <div class="title">Kata laluan pertandingan</div>
+      <p class="muted">Masukkan kata laluan yang diberikan oleh penganjur untuk masuk ke panel peserta.</p>
+      <label for="gpw">Kata laluan pertandingan</label>
+      <input id="gpw" type="password" autocomplete="off">
+      <button class="btn" id="btnGate" ${wait ? 'disabled' : ''}>${wait ? `Cuba lagi dalam ${wait} saat` : 'Masuk'}</button>
+      <div class="msg" id="msgGate"></div>
+    </div>`;
+}
+
+function pesertaView() {
+  if (!gateOk()) return gateHTML();
+  if (me && playersLoaded && !byId(me)) { me = null; try { localStorage.removeItem('kelayakan_me'); } catch (e) {} }
+  if (me && byId(me)) {
+    const p = byId(me);
+    return `${errorHTML()}${posterHTML()}
+      <div class="row" style="margin-bottom:10px"><span class="muted">Anda log masuk · ${esc(p.name)}</span><span class="row" style="gap:8px"><button class="btn small ghost" id="btnKeAdmin" style="margin:0">Kembali ke Admin</button><button class="btn small ghost" id="btnLogout" style="margin:0">Keluar pertandingan</button></span></div>
+      ${statusBanner(p)}
+      ${shootoffPanel(p)}
+      ${myMatch(p.acara, p.id) ? matchEntryHTML(p, myMatch(p.acara, p.id)) : scoreHTML(p, false)}`;
+  }
+  const full = countAcara(acara) >= MAX_PER_ACARA;
+  return `${errorHTML()}${posterHTML()}
+    <div class="card">
+      <div class="title">Log masuk peserta</div>
+      <label for="lg">Nama</label>
+      <select id="lg">
+        <option value="">Pilih nama</option>
+        ${players.map(p => `<option value="${p.id}">${esc(p.name)} · ${esc(p.acara)}</option>`).join('')}
+      </select>
+      <label for="lpn">PIN</label>
+      <input id="lpn" type="password" inputmode="numeric" maxlength="4">
+      <button class="btn" id="btnLogin">Masuk</button>
+      <div class="msg" id="msgLogin"></div>
+    </div>`;
+}
+
+// Perlawanan langsung: sekurang-kurangnya satu End sudah dihantar, belum ada pemenang
+function liveMatches(a) {
+  const out = [];
+  ROUNDS_ALL.forEach(rd => {
+    for (let i = 0; i < rd.n; i++) {
+      const mid = `${rd.key}-${i}`, t = teams(mid, a);
+      if (!t[0] || !t[1] || winner(mid, a)) continue;
+      const r = matchResult(a, mid, t);
+      const started = mSent(a, mid, t[0]).some(Boolean) || mSent(a, mid, t[1]).some(Boolean);
+      if (started) out.push({mid, t, r, label: rd.label});
+    }
+  });
+  return out;
+}
+function liveHTML(a) {
+  const list = liveMatches(a);
+  if (!list.length) return '';
+  return `<div class="card" style="border-color:#c0392b">
+    <div class="title"><span class="ldot"></span>Perlawanan langsung</div>
+    ${list.map(x => `<div class="lrow">
+      <div><div class="muted">${esc(x.label)} <span class="livepill">LIVE</span></div>
+        <strong>${esc(nameOf(x.t[0]))}</strong> v <strong>${esc(nameOf(x.t[1]))}</strong></div>
+      <div class="big" style="font-size:24px;white-space:nowrap">${x.r.pts[0]} – ${x.r.pts[1]}</div>
+    </div>`).join('')}
+    <div class="muted" style="margin-top:6px">Mata dikira selepas kedua-dua pemanah menghantar End yang sama. Kemas kini secara langsung.</div>
+  </div>`;
+}
+// Progres: satu kotak untuk setiap End (hijau = sudah dihantar)
+function progHTML(p) {
+  const s = sentOf(p);
+  return `<span class="pg" title="${s.filter(Boolean).length}/${ENDS} End">${s.map(x => `<i class="${x ? 'on' : ''}"></i>`).join('')}</span>`;
+}
+
+// ================= LANE SCORECARD (awam) =================
+let laneFilter = 'all', nameQuery = '';
+function scorecardView() {
+  return `${errorHTML()}${acaraSelect('acaraSel')}
+    <div class="row" style="margin-top:10px;gap:8px">
+      <select id="laneSel" aria-label="Lane" style="width:auto;flex:0 0 auto">
+        <option value="all">Semua lane</option>
+        ${[1,2,3,4,5].map(n => `<option value="${n}" ${laneFilter === String(n) ? 'selected' : ''}>Lane ${n}</option>`).join('')}
+      </select>
+      <input id="carian" type="text" placeholder="Cari nama peserta" value="${esc(nameQuery)}" style="flex:1;min-width:160px">
+    </div>
+    <div style="height:10px"></div>
+    <div id="scList">${scorecardList(acara)}</div>`;
+}
+// Senarai kad scorecard. Lane = nombor depan No. Badan (contoh 3C = Lane 3).
+function scorecardList(a) {
+  const all = ranking(a);
+  if (!all.length) return `<p class="hint">Belum ada peserta untuk ${a}.</p>`;
+  const q = nameQuery.trim().toLowerCase();
+  const list = all.filter(r =>
+    (laneFilter === 'all' || String(r.p.group || '')[0] === laneFilter) &&
+    (!q || r.p.name.toLowerCase().includes(q)));
+  if (!list.length) return `<p class="hint">Tiada peserta sepadan dengan carian atau lane ini.</p>`;
+  const live = liveMatches(a);
+  return list.map(r => {
+    const ends = endsOf(r.p), sent = sentOf(r.p);
+    const isLive = live.some(x => x.t.includes(r.p.id));
+    return `<div class="sc">
+      <div class="sc-head">
+        <div class="sc-rank">${r.rank}</div>
+        <div class="sc-name">
+          <div class="sc-n">${esc(r.p.name)}${isLive ? '<span class="livepill">LIVE</span>' : ''}</div>
+          <div class="muted">${esc(r.p.acara)} · No. Badan ${r.p.group || '-'}</div>
+        </div>
+        <div class="sc-tot"><div class="muted">Jumlah</div><div class="big">${r.t}</div><div class="muted">Jumlah 7: ${r.s7}</div></div>
+      </div>
+      <div class="sc-ends">
+        ${ends.map((e, i) => { const st = endStats(r.p, i); return `<div class="sc-end ${sent[i] ? 'done' : ''}">
+          <div class="sc-no">E${i+1}</div>
+          ${st && st.mode === 'total'
+            ? `<div class="sc-arrows" style="grid-template-columns:1fr"><span class="sc-a">${st.t}</span></div>`
+            : st && st.mode === 'arrow'
+              ? `<div class="sc-arrows">${e.map(v => `<span class="sc-a ${v === 7 ? 'x7' : ''}">${label(v)}</span>`).join('')}</div>`
+              : `<div class="sc-arrows" style="grid-template-columns:1fr"><span class="sc-a">–</span></div>`}
+          <div class="sc-sum">${st ? st.t : '–'}</div>
+        </div>`; }).join('')}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function papanView() {
+  const list = ranking(acara);
+  const cut = list[TOP - 1];
+  let shown = list;
+  if (board === 'top') shown = list.filter(r => r.rank <= TOP || (cut && r.t === cut.t && r.s7 === cut.s7));
+  const lastTop = shown.reduce((acc, r, i) => r.rank <= TOP ? i : acc, -1);
+  const notDone = list.filter(r => r.done < ENDS).length;
+  const html = `
+    ${errorHTML()}
+    ${acaraSelect('acaraSel')}
+    
+    ${liveHTML(acara)}
+    ${!list.length ? `<p class="hint">Belum ada peserta untuk ${acara}.</p>` : `
+    <div class="muted" style="margin-bottom:8px">Langsung · ${notDone} masih dalam pertandingan</div>
+    <table>
+      <tr><th>No</th><th>Nama</th><th>No. Badan</th><th class="num">Jumlah</th><th class="num">Jumlah 7</th><th>Progres</th></tr>
+      ${shown.map((r, i) => {
+        const key = acara + '|' + r.p.id;
+        const pr = prevRank[key];
+        let mv = '';
+        if (pr !== undefined && pr !== r.rank) mv = pr > r.rank ? '<span class="mv up">▲</span>' : '<span class="mv down">▼</span>';
+        return `<tr class="${i === lastTop ? 'cut' : ''} ${r.rank > TOP ? 'out' : ''}">
+          <td class="rank">${r.rank}${mv}</td>
+          <td>${esc(r.p.name)}</td>
+          <td>${r.p.group || '-'}</td>
+          <td class="num">${r.t}</td>
+          <td class="num">${r.s7}</td>
+          <td>${progHTML(r.p)}</td>
+        </tr>`;}).join('')}
+    </table>
+
+    <p class="hint">Kedudukan dikira mengikut Jumlah, kemudian Jumlah 7. ▲/▼ menunjukkan pergerakan sejak paparan terakhir.</p>`}`;
+  prevRank = {};
+  list.forEach(r => { prevRank[acara + '|' + r.p.id] = r.rank; });
+  return html;
+}
+
+function cetakHTML() {
+  const list = ranking(acara), e = evt();
+  const meta = [e.tarikh, e.tempat].filter(Boolean).map(esc).join(' · ');
+  return `
+    <div class="pr-head">
+      <img class="pr-logo" src="${logo || 'icon-512.png'}" alt="Logo">
+      <div>
+        <div class="pr-title">${esc(e.title)}</div>
+        <div class="pr-sub">Senarai Rasmi Keputusan Pusingan Kelayakan · ${esc(acara)}</div>
+        ${meta ? `<div class="pr-sub">${meta}</div>` : ''}
+        ${e.anjuran ? `<div class="pr-sub">Anjuran: ${esc(e.anjuran)}</div>` : ''}
+      </div>
+    </div>
+    <table>
+      <tr><th>Kedudukan</th><th>Nama</th><th>No. Badan</th><th>Skor Pusingan Kelayakan</th><th>Jumlah 7</th></tr>
+      ${list.map(r => `<tr><td>${r.rank}</td><td>${esc(r.p.name)}</td><td>${r.p.group || '-'}</td><td>${r.t}</td><td>${r.s7}</td></tr>`).join('')}
+    </table>
+    <div class="pr-foot">Dicetak: ${new Date().toLocaleDateString('ms-MY')}</div>`;
+}
+
+function matchCard(round, i, a, adminMode) {
+  const mid = `${round.key}-${i}`;
+  const [A, B] = teams(mid, a);
+  const w = winner(mid, a);
+  const tm = brk(a).time[mid] || '';
+  const row = id => id
+    ? `<button class="team ${w === id ? 'won' : ''}" data-win="${mid}|${id}" ${adminMode ? '' : 'disabled'}>${esc(nameOf(id))}</button>`
+    : `<div class="team tbd">Menunggu keputusan</div>`;
+  return `<div class="match">${row(A)}${row(B)}
+    <div style="padding:6px 10px;border-top:1px solid var(--line)">
+      ${adminMode ? `<input type="text" data-time="${mid}" value="${esc(tm)}" placeholder="Masa / gelanggang" style="font-size:13px;padding:6px">` : `<span class="muted">${esc(tm) || 'Masa belum ditetapkan'}</span>`}
+    </div></div>`;
+}
+
+function jadualView() {
+  const list = ranking(acara);
+  const top = list.slice(0, TOP);
+  const locked = !!brk(acara).seeds;
+  let out = `${errorHTML()}${acaraSelect('acaraSel')}`;
+  if (!locked) {
+    out += `<div class="card" style="margin-top:10px"><div class="title">Kedudukan sementara</div>
+      <p class="muted">Belum dikunci. Admin boleh kunci 16 terbaik di tab Admin selepas semua pemanah selesai.</p>
+      ${top.length < TOP ? `<p class="hint">Perlu sekurang-kurangnya 16 peserta untuk bracket (ada ${top.length}).</p>` : ''}
+      <table>${top.map(r => `<tr><td class="rank">${r.rank}</td><td>${esc(r.p.name)}</td><td class="num">${r.t}</td><td class="num">${r.s7}</td></tr>`).join('')}</table></div>`;
+    return out;
+  }
+  out += `<div class="muted" style="margin:10px 0 4px">Seeding dikunci · 1 lawan 16, 2 lawan 15, dan seterusnya. Ranking 1 dan 2 hanya bertemu di final.</div>`;
+  out += bracketHTML(acara, adminOk);
+  out += seedCardsHTML(acara);
+  if (adminOk) out += adminMatchHTML(acara);
+  return out;
+}
+
+function adminView() {
+  if (!adminOk) {
+    return `${errorHTML()}<div class="card">
+      <div class="title">Log masuk admin</div>
+      ${auth.currentUser && !auth.currentUser.isAnonymous ? `<div class="err">Akaun ${esc(auth.currentUser.email || '')} belum diberi kebenaran admin.<br>UID: <b>${auth.currentUser.uid}</b><br>Tambah UID ini sebagai dokumen dalam koleksi <b>admins</b> (Firestore) dengan field <b>aktif</b> = true.</div><button class="btn ghost" id="btnAdminLogout">Log keluar</button>` : ''}
+      <label for="aemel">E-mel admin</label>
+      <input id="aemel" type="email" autocomplete="username">
+      <label for="apin">Kata laluan admin</label>
+      <input id="apin" type="password">
+      <button class="btn" id="btnAdminLogin">Masuk</button>
+      <div class="msg" id="msgAdmin"></div>
+    </div>`;
+  }
+  const list = players.filter(p => p.acara === acara);
+  const b = brk(acara);
+  const hasWins = Object.values(b.win).some(Boolean) || matchStarted(acara);
+  const ranks = ranking(acara);
+  const picked = adminPick && byId(adminPick);
+  const full = countAcara(acara) >= MAX_PER_ACARA;
+  return `${errorHTML()}
+    <div class="row" style="margin-bottom:10px"><span class="muted">Mod admin</span><button class="btn small ghost" id="btnAdminLogout">Keluar admin</button></div>
+    ${acaraSelect('acaraSel')}
+
+    <div class="card" style="margin-top:10px">
+      <div class="title">Poster (4 × 5 inci)</div>
+      ${poster ? `<img src="${poster}" alt="Poster" style="width:120px;border:1px solid var(--line);border-radius:6px">` : `<div class="muted">Tiada poster lagi.</div>`}
+      <input id="poster" type="file" accept="image/*" style="margin-top:10px">
+      ${poster ? `<button class="btn small danger" id="btnPosterDel" style="margin-top:8px">Padam poster</button>` : ''}
+    </div>
+
+    <div class="card">
+      <div class="title">Kata laluan pertandingan</div>
+      <p class="muted">${gateHash ? 'Aktif. Peserta perlu masukkan kata laluan ini sebelum log masuk.' : 'Belum ditetapkan. Panel peserta terbuka tanpa kata laluan.'}</p>
+      <label for="gatePw">Kata laluan baharu (minimum 8 aksara)</label>
+      <input id="gatePw" type="text" autocomplete="off">
+      <button class="btn" id="btnSetGate">Simpan kata laluan</button>
+      ${gateHash ? '<button class="btn small danger" id="btnGateDel" style="margin-top:8px">Buang kata laluan</button>' : ''}
+      <div class="msg" id="msgGate2"></div>
+    </div>
+
+    <div class="card">
+      <div class="title">Maklumat pertandingan</div>
+      <label for="evTitle">Nama pertandingan</label>
+      <input id="evTitle" type="text" value="${esc(evt().title)}">
+      <label for="evTarikh">Tarikh</label>
+      <input id="evTarikh" type="text" value="${esc(evt().tarikh)}" placeholder="Contoh: 20 Disember 2026">
+      <label for="evTempat">Tempat</label>
+      <input id="evTempat" type="text" value="${esc(evt().tempat)}">
+      <label for="evAnjur">Anjuran</label>
+      <input id="evAnjur" type="text" value="${esc(evt().anjuran)}">
+      <button class="btn" id="btnSaveEvent">Simpan maklumat</button>
+      <div class="msg" id="msgEvent"></div>
+      <label for="logo">Logo pertandingan (untuk PDF)</label>
+      <input id="logo" type="file" accept="image/*">
+      ${logo ? `<img src="${logo}" alt="Logo" style="max-height:80px;margin-top:10px">` : ''}
+      ${logo ? `<button class="btn small danger" id="btnLogoDel" style="margin-top:8px">Padam logo</button>` : ''}
+    </div>
+
+    ${ringkasHTML(acara)}
+    ${subadminCardHTML()}
+    ${logCardHTML()}
+    ${backupCardHTML()}
+    <div class="card">
+      <div class="title">Panel peserta &amp; cetakan</div>
+      <p class="muted">Peserta log masuk dengan nama dan PIN untuk isi markah. Pendaftaran dibuat oleh admin.</p>
+      <button class="btn ghost" id="btnPanelPeserta">Buka panel isi markah peserta</button>
+      <button class="btn" id="btnCetak">Senarai rasmi (PDF)</button>
+    </div>
+
+    <div class="card">
+      <div class="title">Tambah peserta</div>
+      <label for="anm">Nama</label>
+      <input id="anm" type="text" ${full ? 'disabled' : ''}>
+      <label for="apn">PIN peserta (4 digit)</label>
+      <input id="apn" type="text" inputmode="numeric" maxlength="4" ${full ? 'disabled' : ''}>
+      <button class="btn" id="btnAdd" ${full ? 'disabled' : ''}>Tambah ke ${acara}</button>
+      <div class="msg" id="msgAdd">${list.length} daripada ${MAX_PER_ACARA} peserta · No. Badan 1A–5H</div>
+    </div>
+
+    <div class="card">
+      <div class="title">Data ujian (${acara})</div>
+      <p class="muted">Jana peserta rawak dengan 10 End siap untuk menguji Dashboard dan 16 Terbaik. Peserta ujian ditanda dan boleh dipadam. PIN ujian: 0000.</p>
+      <button class="btn gold" id="btnDemo">Jana data ujian (sehingga 40)</button>
+      <button class="btn danger" id="btnPadamDemo" style="margin-top:8px">Padam data ujian</button>
+      <div class="msg">${players.filter(p => p.acara === acara && p.demo).length} peserta ujian dalam ${acara}</div>
+    </div>
+
+    <div class="card" style="padding:0;overflow-x:auto">
+      <table>
+        <tr><th>No</th><th>Nama</th><th>No. Badan</th><th class="num">Jumlah</th><th class="num">Jumlah 7</th><th></th></tr>
+        ${ranks.map((r, i) => `<tr>
+          <td class="rank">${i+1}</td>
+          <td>${esc(r.p.name)}</td>
+          <td><select data-grp="${r.p.id}" aria-label="No. Badan">${BADGES.map(b => `<option value="${b}" ${r.p.group === b ? 'selected' : ''} ${takenBadge(acara, r.p.id).has(b) ? 'disabled' : ''}>${b}</option>`).join('')}</select></td>
+          <td class="num">${r.t}</td>
+          <td class="num">${r.s7}</td>
+          <td style="white-space:nowrap">
+            <button class="btn small ghost" data-admin-nama="${r.p.id}">Nama</button>
+            <button class="btn small ghost" data-admin-edit="${r.p.id}">Markah</button>
+            <button class="btn small ghost" data-admin-pin="${r.p.id}">PIN</button>
+            <button class="btn small danger" data-admin-del="${r.p.id}">Padam</button>
+          </td>
+        </tr>`).join('')}
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="title">16 terbaik · ${acara}</div>
+      ${shootoffAdminHTML(acara)}
+      ${b.seeds
+        ? `<p class="muted">Seeding sudah dikunci.</p>
+           <button class="btn gold" id="btnBuka">Buka semula kunci</button>
+           <button class="btn danger" id="btnResetPerlawanan" style="margin-top:8px">Reset data perlawanan sahaja</button>
+           <div class="msg">Buka semula kunci atau reset akan memadam semua markah perlawanan dan keputusan bracket. Kelayakan tidak terjejas.</div>`
+        : `<p class="muted">Kunci seeding selepas semua pemanah selesai.</p>
+           <button class="btn gold" id="btnKunci" ${ranks.length < TOP || !shootoffStatus(acara).ok ? 'disabled' : ''}>Kunci 16 terbaik</button>
+           <div class="msg">${ranks.length < TOP ? `Perlu sekurang-kurangnya 16 peserta (ada ${ranks.length}).` : shootoffStatus(acara).msg}</div>`}
+    </div>
+
+    ${picked && picked.acara === acara
+      ? `<div class="muted" style="margin:6px 0">Admin sedang kemas kini markah:</div>${scoreHTML(picked, true)}`
+      : `<p class="hint">Tekan "Markah" pada peserta untuk isi atau betulkan markah mereka. Perubahan admin disimpan serta-merta.</p>`}`;
+}
+
+function render() {
+  document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
+  // Subadmin: hanya tab Isi Markah; tab Admin disembunyikan
+  const navAdmin = document.querySelector('[data-tab="admin"]');
+  const navMarkah = document.querySelector('[data-tab="markah"]');
+  if (navAdmin) navAdmin.hidden = adminRole === 'sub';
+  if (navMarkah) navMarkah.hidden = adminRole !== 'sub';
+  if (tab === 'admin' && adminRole === 'sub') tab = 'markah';
+  const app = $('app');
+  if (tab === 'peserta') app.innerHTML = pesertaView();
+  else if (tab === 'papan') app.innerHTML = papanView();
+  else if (tab === 'scorecard') app.innerHTML = scorecardView();
+  else if (tab === 'jadual') app.innerHTML = jadualView();
+  else if (tab === 'markah') app.innerHTML = markahView();
+  else app.innerHTML = adminView();
+}
+// Elak paparan dikemas kini ketika sedang menaip atau ketika peserta ada markah belum dihantar
+function safeRender() {
+  const a = document.activeElement;
+  const typing = a && ['INPUT', 'SELECT', 'TEXTAREA'].includes(a.tagName);
+  if (typing || (tab === 'peserta' && pState.dirty)) { pendingRender = true; return; }
+  pendingRender = false;
+  render();
+}
+document.addEventListener('focusout', () => setTimeout(() => { if (pendingRender) safeRender(); }, 0));
+
+// ================= LANGGANAN LANGSUNG =================
+COL.players.onSnapshot(snap => {
+  players = snap.docs.map(d => ({id: d.id, ...d.data()}));
+  playersLoaded = true;
+  safeRender();
+}, err => showErr('Gagal baca peserta: ' + err.message));
+
+COL.bracket.onSnapshot(snap => {
+  brackets = {};
+  snap.forEach(d => { brackets[d.id] = d.data(); });
+  safeRender();
+}, err => showErr('Gagal baca bracket: ' + err.message));
+
+COL.matches.onSnapshot(snap => {
+  matches = {};
+  snap.forEach(d => { matches[d.id] = d.data(); });
+  safeRender();
+}, () => {});
+
+COL.settings.doc('gate').onSnapshot(d => { gateHash = d.exists ? (d.data().hash || null) : null; safeRender(); }, () => {});
+COL.settings.doc('event').onSnapshot(d => { evtDoc = d.exists ? d.data() : {}; safeRender(); }, () => {});
+COL.settings.doc('logo').onSnapshot(d => { logo = d.exists ? (d.data().data || null) : null; safeRender(); }, () => {});
+
+COL.settings.doc('poster').onSnapshot(d => {
+  poster = d.exists ? (d.data().data || null) : null;
+  safeRender();
+}, () => {});
+
+// ================= LOG MASUK FIREBASE =================
+auth.onAuthStateChanged(u => {
+  if (adminUnsub) { adminUnsub(); adminUnsub = null; }
+  adminRole = null;
+  adminOk = false;
+  if (!u) {
+    auth.signInAnonymously().catch(e => showErr('Aktifkan "Anonymous" dalam Firebase Authentication. ' + e.message));
+  } else if (!u.isAnonymous) {
+    // Admin sah jika UID mereka wujud dalam koleksi 'admins'
+    adminUnsub = COL.admins.doc(u.uid).onSnapshot(d => { adminOk = d.exists; adminRole = d.exists ? (d.data().peranan || 'admin') : null; safeRender(); },
+      () => { adminOk = false; safeRender(); });
+  }
+  safeRender();
+});
+
+// ================= SESI & AUTO LOG KELUAR (1 JAM TIDAK AKTIF) =================
+const IDLE_MS = 60 * 60 * 1000;
+function touchAct() { try { localStorage.setItem('kelayakan_last', String(Date.now())); } catch (e) {} }
+// Log keluar peserta DAN pertandingan serentak (kata laluan pertandingan juga dipadam)
+function doLogoutAll(auto) {
+  me = null; ptrOwner = null;
+  pState = {pid: null, e: -1, vals: Array(ARROWS).fill(null), dirty: false, photo: null};
+  try {
+    localStorage.removeItem('kelayakan_me');
+    localStorage.removeItem('kelayakan_gate');
+    localStorage.removeItem('kelayakan_last');
+  } catch (e) {}
+  if (auto) showErr('Sesi tamat selepas 1 jam tidak aktif. Sila log masuk semula.');
+  else render();
+}
+function idleCheck() {
+  let last = 0, gate = null;
+  try { last = +localStorage.getItem('kelayakan_last') || 0; gate = localStorage.getItem('kelayakan_gate'); } catch (e) {}
+  if ((me || gate) && last && Date.now() - last > IDLE_MS) doLogoutAll(true);
+}
+
+// ================= EKSPORT / IMPORT DATA (ADMIN UTAMA) =================
+async function eksportData() {
+  const out = {versi: 1, dicipta: new Date().toISOString(), players: [], bracket: [], matches: [], settings: []};
+  const ps = await COL.players.get(); ps.forEach(d => out.players.push({id: d.id, data: d.data()}));
+  const bs = await COL.bracket.get(); bs.forEach(d => out.bracket.push({id: d.id, data: d.data()}));
+  const ms = await COL.matches.get(); ms.forEach(d => out.matches.push({id: d.id, data: d.data()}));
+  const st = await COL.settings.get(); st.forEach(d => out.settings.push({id: d.id, data: d.data()}));
+  const blob = new Blob([JSON.stringify(out)], {type: 'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'backup-kelayakan.json';
+  a.click();
+  return out.players.length;
+}
+async function importData(file) {
+  const data = JSON.parse(await file.text());
+  const kumpulan = [['players', COL.players], ['bracket', COL.bracket], ['matches', COL.matches], ['settings', COL.settings]];
+  let jumlah = 0;
+  for (const [kunci, col] of kumpulan) {
+    const items = data[kunci] || [];
+    for (let i = 0; i < items.length; i += 400) {
+      const batch = fdb.batch();
+      items.slice(i, i + 400).forEach(it => batch.set(col.doc(it.id), it.data));
+      await batch.commit();
+      jumlah += Math.min(400, items.length - i);
+    }
+  }
+  return jumlah;
+}
+function backupCardHTML() {
+  if (adminRole !== 'admin') return '';
+  return `<div class="card"><div class="title">Pindah data (eksport / import)</div>
+    <p class="muted">Eksport semua peserta, markah, bracket dan tetapan ke fail JSON. Import fail itu di projek lain untuk pindahkan data. Gambar sasaran tidak dipindahkan.</p>
+    <button class="btn ghost" id="btnEksport">Eksport data (JSON)</button>
+    <label for="impFail">Import fail JSON</label>
+    <input id="impFail" type="file" accept="application/json,.json">
+    <div class="msg" id="msgBackup"></div></div>`;
+}
+
+// ================= LOG AKTIVITI ADMIN & SUBADMIN =================
+function logAct(tindakan, detail) {
+  const u = auth.currentUser;
+  COL.logs.add({masa: TS(), oleh: u ? (u.email || u.uid) : '', tindakan, ...detail}).catch(() => {});
+}
+// App kedua supaya mencipta akaun subadmin tidak melog keluar admin semasa
+let secApp = null;
+function secondaryAuth() {
+  if (!secApp) secApp = firebase.initializeApp(firebaseConfig, 'sekunder');
+  return secApp.auth();
+}
+const MAX_SUBADMIN = 5;
+async function tambahSubadmin(email, pw) {
+  const snap = await COL.admins.where('peranan', '==', 'sub').get();
+  if (snap.size >= MAX_SUBADMIN) throw new Error('Had ' + MAX_SUBADMIN + ' subadmin sudah tercapai.');
+  const sa = secondaryAuth();
+  const cred = await sa.createUserWithEmailAndPassword(email, pw);
+  const uid = cred.user.uid;
+  await sa.signOut();
+  await COL.admins.doc(uid).set({email, peranan: 'sub', aktif: true, dicipta: TS()});
+  logAct('Tambah subadmin', {sasaran: email});
+  return uid;
+}
+async function buangAdmin(uid, email) {
+  await COL.admins.doc(uid).delete();
+  logAct('Buang akses admin', {sasaran: email || uid});
+}
+async function senaraiAdmin() {
+  const snap = await COL.admins.get();
+  const me = auth.currentUser ? auth.currentUser.uid : '';
+  $('subList').innerHTML = `<table><tr><th>E-mel</th><th>Peranan</th><th></th></tr>${snap.docs.map(d => {
+    const x = d.data();
+    const aksi = d.id === me ? '<span class="muted">(anda)</span>'
+      : `<button class="btn small danger" data-subdel="${d.id}" data-subemail="${esc(x.email || '')}">Buang</button>`;
+    return `<tr><td>${esc(x.email || d.id)}</td><td>${esc(x.peranan || 'admin')}</td><td>${aksi}</td></tr>`;
+  }).join('')}</table>`;
+}
+let logDocs = [];
+let logPilih = 'semua', logPeserta = 'semua', logTindakan = 'semua', logDari = '', logHingga = '';
+// Muat SEMUA log secara berperingkat (500 setiap halaman) supaya tiada rekod tertinggal
+async function muatSemuaLog() {
+  if ($('logList')) $('logList').textContent = 'Memuat log...';
+  logDocs = [];
+  let cursor = null;
+  for (;;) {
+    let q = COL.logs.orderBy('masa', 'desc').limit(500);
+    if (cursor) q = q.startAfter(cursor);
+    const snap = await q.get();
+    snap.docs.forEach(d => logDocs.push(d.data()));
+    if (snap.size < 500) break;
+    cursor = snap.docs[snap.docs.length - 1];
+  }
+  renderLog();
+}
+function logLulus(x) {
+  if (logPilih !== 'semua' && (x.oleh || '–') !== logPilih) return false;
+  if (logPeserta !== 'semua' && (x.peserta || '') !== logPeserta) return false;
+  if (logTindakan !== 'semua' && (x.tindakan || '') !== logTindakan) return false;
+  const t = x.masa && x.masa.toDate ? x.masa.toDate() : null;
+  if (logDari && (!t || t < new Date(logDari + 'T00:00:00'))) return false;
+  if (logHingga && (!t || t > new Date(logHingga + 'T23:59:59'))) return false;
+  return true;
+}
+function logListHTML() {
+  if (!logDocs.length) return '<p class="muted">Klik "Muat semua log" untuk melihat rekod.</p>';
+  const uniq = k => [...new Set(logDocs.map(x => x[k]).filter(v => v))].sort();
+  const oleh = [...new Set(logDocs.map(x => x.oleh || '–'))].sort();
+  const opt = (arr, pilih) => arr.map(v => `<option value="${esc(v)}" ${v === pilih ? 'selected' : ''}>${esc(v)}</option>`).join('');
+  const senarai = logDocs.filter(logLulus);
+  const rows = senarai.map(x => {
+    const masa = x.masa && x.masa.toDate ? x.masa.toDate().toLocaleString('ms-MY') : '–';
+    const butiran = Object.entries(x)
+      .filter(([k]) => !['masa', 'oleh', 'tindakan'].includes(k))
+      .map(([k, v]) => `${k}: ${v === null || v === undefined ? '–' : v}`).join(' · ');
+    return `<tr><td>${masa}</td><td>${esc(x.oleh || '–')}</td><td>${esc(x.tindakan || '')}</td><td>${esc(butiran)}</td></tr>`;
+  }).join('');
+  return `<div class="grid-filter">
+      <label>Admin / subadmin</label>
+      <select id="logFilter"><option value="semua">Semua</option>${opt(oleh, logPilih)}</select>
+      <label>Peserta</label>
+      <select id="logPesertaSel"><option value="semua">Semua peserta</option>${opt(uniq('peserta'), logPeserta)}</select>
+      <label>Tindakan</label>
+      <select id="logTindakanSel"><option value="semua">Semua tindakan</option>${opt(uniq('tindakan'), logTindakan)}</select>
+      <label>Dari tarikh</label>
+      <input id="logDari" type="date" value="${logDari}">
+      <label>Hingga tarikh</label>
+      <input id="logHingga" type="date" value="${logHingga}">
+    </div>
+    <p class="muted" style="margin:0 0 8px">${senarai.length} rekod daripada ${logDocs.length}</p>
+    <div style="overflow-x:auto"><table>
+      <tr><th>Masa</th><th>Oleh</th><th>Tindakan</th><th>Butiran</th></tr>
+      ${rows || '<tr><td colspan="4" class="muted">Tiada rekod untuk penapis ini.</td></tr>'}
+    </table></div>`;
+}
+function renderLog() { if ($('logList')) $('logList').innerHTML = logListHTML(); }
+function logCardHTML() {
+  if (adminRole !== 'admin') return '';
+  return `<div class="card"><div class="title">Log aktiviti</div>
+    <p class="muted">Rekod setiap perubahan markah, peserta, pemenang dan akses admin. Tapis mengikut admin atau subadmin.</p>
+    <button class="btn ghost" id="btnLogLoad">Muat semua log</button>
+    <div id="logList" style="margin-top:10px">${logListHTML()}</div></div>`;
+}
+function subadminCardHTML() {
+  if (adminRole !== 'admin') return '';
+  return `<div class="card"><div class="title">Akaun admin</div>
+    <p class="muted">Tambah sehingga ${MAX_SUBADMIN} subadmin tanpa ke Firebase Console. Subadmin boleh urus markah tetapi tidak boleh tambah atau buang admin.</p>
+    <label for="saEmel">E-mel subadmin</label>
+    <input id="saEmel" type="email" autocomplete="off">
+    <label for="saPw">Kata laluan sementara (minimum 8 aksara)</label>
+    <input id="saPw" type="text" autocomplete="off">
+    <button class="btn" id="btnTambahSub">Tambah subadmin</button>
+    <div class="msg" id="msgSub"></div>
+    <button class="btn ghost" id="btnSubList" style="margin-top:12px">Senarai admin</button>
+    <div id="subList" style="margin-top:10px"></div></div>`;
+}
+
+// ================= TAB ISI MARKAH (ADMIN & SUBADMIN) =================
+let markahPid = null;
+let markahMode = 'arrow';
+
+// Mod jumlah per End (tanpa anak panah) untuk pusingan kelayakan
+function markahTotalHTML(p) {
+  const sent = sentOf(p);
+  const fo = openEnd(sent);
+  const dikunci = !!brk(p.acara).seeds;
+  const rows = Array.from({length: ENDS}, (_, e) => {
+    const st = endStats(p, e);
+    const buka = !dikunci && e === fo && !st;
+    const status = st ? (st.mode === 'total' ? 'Jumlah dihantar' : 'Anak panah') : (buka ? 'Sedia' : 'Belum');
+    return `<tr>
+      <td>End ${e + 1}</td>
+      <td><input id="mt${e}" type="number" min="0" max="42" inputmode="numeric" value="${st ? st.t : ''}" ${buka ? '' : 'disabled'} style="width:80px"></td>
+      <td><input id="ms${e}" type="number" min="0" max="6" inputmode="numeric" placeholder="0" value="${st ? st.s7 : ''}" ${buka ? '' : 'disabled'} style="width:64px"></td>
+      <td class="muted">${status}</td>
+      <td>${buka ? `<button class="btn small gold" data-tsend="${e}">Hantar</button>` : ''}</td>
+    </tr>`;
+  }).join('');
+  return `<div class="card">
+    <div class="title">Jumlah markah per End</div>
+    <p class="muted">Masukkan jumlah (0 hingga 42) untuk End yang sedang dibuka. Jumlah 7 ialah pilihan (kosong = 0). End yang sudah dihantar dikunci.</p>
+    <div style="overflow-x:auto"><table>
+      <tr><th>End</th><th>Jumlah</th><th>Jumlah 7</th><th>Status</th><th></th></tr>${rows}
+    </table></div>
+    ${dikunci ? '<p class="hint">Kelayakan telah dikunci. Mod jumlah tidak tersedia.</p>' : ''}
+  </div>`;
+}
+
+async function sendTotalEnd(p, e) {
+  const tvEl = $('mt' + e), svEl = $('ms' + e);
+  const tv = tvEl ? tvEl.value.trim() : '', sv = svEl ? svEl.value.trim() : '';
+  if (tv === '') { showErr('Masukkan jumlah untuk End ' + (e + 1) + '.'); return; }
+  const t = +tv, s7 = sv === '' ? 0 : +sv;
+  if (!Number.isInteger(t) || t < 0 || t > 42 || !Number.isInteger(s7) || s7 < 0 || s7 > 6) {
+    showErr('Jumlah mesti 0 hingga 42, dan Jumlah 7 0 hingga 6.'); return;
+  }
+  if (endStats(p, e)) { showErr('End ini sudah dihantar.'); return; }
+  const et = (p.endTotals || Array(ENDS).fill(null)).slice(); et[e] = t;
+  const es = (p.endSevens || Array(ENDS).fill(null)).slice(); es[e] = s7;
+  const ends = (p.ends || []).slice(); while (ends.length < FLAT) ends.push(null);
+  for (let j = 0; j < ARROWS; j++) ends[e * ARROWS + j] = null;
+  const sent = sentOf(p).slice(); sent[e] = true;
+  try {
+    await COL.players.doc(p.id).update({endTotals: et, endSevens: es, ends, sent});
+    logAct('Hantar jumlah End', {peserta: p.name, end: e + 1, jumlah: t, jumlah7: s7});
+  } catch (err) { showErr('Gagal hantar: ' + err.message); }
+}
+
+function markahView() {
+  if (!adminOk) return `${errorHTML()}<div class="card"><p class="muted">Sila log masuk melalui menu Admin.</p></div>`;
+  const list = players.filter(p => p.acara === acara);
+  if (!list.length) return `${errorHTML()}${acaraSelect('acaraSel')}<p class="hint">Tiada peserta untuk ${acara}.</p>`;
+  if (!markahPid || !list.some(p => p.id === markahPid)) markahPid = list[0].id;
+  const p = byId(markahPid);
+  const mm = brk(p.acara).seeds ? myMatch(p.acara, p.id) : null;
+  const modeBar = `<div class="seg" style="margin-top:10px">
+      <button data-mmode="arrow" aria-pressed="${markahMode === 'arrow'}">Anak panah</button>
+      <button data-mmode="total" aria-pressed="${markahMode === 'total'}">Jumlah per End</button>
+    </div>`;
+  let panel;
+  if (markahMode === 'total') {
+    panel = mm ? '<div class="card"><p class="muted">Mod jumlah hanya untuk pusingan kelayakan. Gunakan mod anak panah untuk penyingkiran.</p></div>' : markahTotalHTML(p);
+  } else {
+    panel = mm ? matchEntryHTML(p, mm) : scoreHTML(p, false);
+  }
+  return `${errorHTML()}${acaraSelect('acaraSel')}
+    <div class="card" style="margin-top:10px">
+      <label for="mkPeserta">Peserta</label>
+      <select id="mkPeserta">${list.map(x => `<option value="${x.id}" ${x.id === markahPid ? 'selected' : ''}>${esc(x.name)}${x.group ? ' · ' + esc(x.group) : ''}</option>`).join('')}</select>
+      ${modeBar}
+    </div>
+    ${panel}`;
+}
+
+// ================= TINDAKAN =================
+async function doRegister() {
+  const nm = $('nm').value.trim();
+  const pn = $('pn').value.trim();
+  const ac = $('ract').value;
+  const msg = $('msgDaftar');
+  if (!nm) { msg.textContent = 'Sila isi nama penuh.'; return; }
+  if (!/^\d{4}$/.test(pn)) { msg.textContent = 'PIN mesti 4 digit.'; return; }
+  if (countAcara(ac) >= MAX_PER_ACARA) { msg.textContent = 'Acara ini sudah penuh.'; return; }
+  if (!$('nb').value || takenBadge(ac).has($('nb').value)) { msg.textContent = 'Sila pilih No. Badan yang tersedia.'; return; }
+  if (players.some(p => p.acara === ac && p.name.toLowerCase() === nm.toLowerCase())) { msg.textContent = 'Nama ini sudah berdaftar untuk acara ini.'; return; }
+  const id = 'p' + Date.now().toString(36);
+  try {
+    await COL.players.doc(id).set({
+      name: nm, acara: ac, group: $('nb').value, pinHash: await hashPin(id, pn),
+      ends: Array(FLAT).fill(null), sent: Array(ENDS).fill(false), createdAt: TS()
+    });
+    acara = ac; me = id;
+    try { localStorage.setItem('kelayakan_me', id); } catch (e) {}
+    render();
+  } catch (e) { msg.textContent = 'Gagal daftar: ' + e.message; }
+}
+
+async function doLogin() {
+  const pid = $('lg').value;
+  const pin = $('lpn').value;
+  const msg = $('msgLogin');
+  const p = byId(pid);
+  if (!p) { msg.textContent = 'Pilih nama.'; return; }
+  if ((await hashPin(pid, pin)) !== p.pinHash) { msg.textContent = 'PIN salah.'; return; }
+  acara = p.acara; me = pid;
+  try { localStorage.setItem('kelayakan_me', pid); } catch (e) {}
+  touchAct();
+  render();
+}
+
+async function sendEnd(pArg) {
+  const p = pArg || byId(me);
+  if (!p) return;
+  const e = endIdx;
+  const vals = pState.vals.slice();
+  if (lockedArrow(p, e) || vals.some(v => v === null)) return;
+  const flat = (p.ends || []).slice();
+  while (flat.length < FLAT) flat.push(null);
+  vals.forEach((v, j) => { flat[e * ARROWS + j] = v; });
+  const sent = sentOf(p).slice();
+  sent[e] = true;
+  const batch = fdb.batch();
+  const etArr = (p.endTotals || Array(ENDS).fill(null)).slice(); etArr[e] = null;
+  const esArr = (p.endSevens || Array(ENDS).fill(null)).slice(); esArr[e] = null;
+  batch.update(COL.players.doc(p.id), {ends: flat, sent, endTotals: etArr, endSevens: esArr});
+  if (pState.photo) batch.set(COL.photos.doc(p.id + '_' + e), {data: pState.photo, at: TS()});
+  try {
+    await batch.commit();
+    if (pState.photo) photoCache[p.id + '_' + e] = pState.photo;
+    pState.dirty = false;
+    pState.photo = null;
+    if (e < ENDS - 1) endIdx = e + 1;
+    slotIdx = 0;
+    render();
+  } catch (err) { showErr('Gagal hantar End: ' + err.message); }
+}
+
+// ================= PERLAWANAN PENYINGKIRAN (3 anak panah, 2 mata setiap End, 6 mata menang) =================
+// Setiap End beri jumlah 2 mata (menang 2, atau seri 1+1). Selepas 5 End, jumlah mata 10,
+// jadi perlawanan pasti ada pemenang paling lama pada End ke-6.
+const MEND = 6, MARR = 3, MWIN = 6, MFLAT = MEND * MARR;
+const eSum = e => e.reduce((s, v) => s + (v ?? 0), 0);
+// End 1–5: 3 anak panah. End 6: 1 anak panah sahaja.
+const nArr = e => (e === MEND - 1 ? 1 : MARR);
+function mData(a, mid) { return matches[a + '_' + mid] || {}; }
+function mScores(a, mid, pid) {
+  const f = ((mData(a, mid).scores || {})[pid]) || [];
+  return Array.from({length: MEND}, (_, e) => Array.from({length: MARR}, (_, j) => f[e*MARR + j] ?? null));
+}
+function mSent(a, mid, pid) {
+  return ((mData(a, mid).sent || {})[pid]) || Array(MEND).fill(false);
+}
+// Keputusan perlawanan: setiap End dikira hanya bila kedua-dua pemanah sudah hantar End itu
+function matchResult(a, mid, t) {
+  const out = {ends: [], pts: [0, 0], winner: null, decided: false};
+  if (!t[0] || !t[1]) return out;
+  const A = mScores(a, mid, t[0]), B = mScores(a, mid, t[1]);
+  const sA = mSent(a, mid, t[0]), sB = mSent(a, mid, t[1]);
+  let pa = 0, pb = 0, totA = 0, totB = 0;
+  for (let e = 0; e < MEND; e++) {
+    if (!(sA[e] && sB[e])) break;
+    const ea = eSum(A[e]), eb = eSum(B[e]);
+    const last = e === MEND - 1;
+    if (last && ea === eb) break; // Seri End 6: tidak dikira, kedua-dua pihak ulang End 6
+    let ra = 0, rb = 0;
+    if (last) { if (ea > eb) ra = 1; else rb = 1; }
+    else if (ea > eb) ra = 2; else if (eb > ea) rb = 2; else { ra = 1; rb = 1; }
+    pa += ra; pb += rb; totA += ea; totB += eb;
+    out.ends.push({e, ea, eb, ra, rb});
+    if (pa >= MWIN || pb >= MWIN) {
+      if (pa >= MWIN && pb < MWIN) out.winner = t[0];
+      else if (pb >= MWIN && pa < MWIN) out.winner = t[1];
+      else {
+        // Kedua-dua capai 6 pada End yang sama: jumlah anak panah, kemudian Jumlah 7
+        const s7A = A.slice(0, out.ends.length).flat().filter(v => v === 7).length;
+        const s7B = B.slice(0, out.ends.length).flat().filter(v => v === 7).length;
+        if (totA !== totB) out.winner = totA > totB ? t[0] : t[1];
+        else if (s7A !== s7B) out.winner = s7A > s7B ? t[0] : t[1];
+      }
+      break;
+    }
+  }
+  out.pts = [pa, pb];
+  // Selepas 10 End tanpa pemenang: mata, kemudian jumlah anak panah
+  if (!out.winner && out.ends.length === MEND) {
+    if (pa !== pb) out.winner = pa > pb ? t[0] : t[1];
+    else if (totA !== totB) out.winner = totA > totB ? t[0] : t[1];
+  }
+  out.decided = !!out.winner;
+  return out;
+}
+function autoWinner(mid, a, t) { return matchResult(a, mid, t).winner; }
+function matchStarted(a) {
+  return Object.keys(matches).some(k => k.startsWith(a + '_') &&
+    Object.values(matches[k].sent || {}).some(s => s.some(Boolean)));
+}
+function myMatch(a, pid) {
+  if (!brk(a).seeds) return null;
+  let found = null;
+  for (const rd of ROUNDS_ALL) for (let i = 0; i < rd.n; i++) {
+    const mid = `${rd.key}-${i}`;
+    if (teams(mid, a).includes(pid)) {
+      if (!winner(mid, a)) return mid;
+      found = mid;
+    }
+  }
+  return found;
+}
+function syncM(p, mid) {
+  const sc = ((mData(p.acara, mid).scores || {})[p.id]) || [];
+  const srv = Array.from({length: MARR}, (_, j) => sc[endIdx*MARR + j] ?? null);
+  if (mState.mid !== mid || mState.e !== endIdx) {
+    mState = {mid, e: endIdx, vals: Array(MARR).fill(null), dirty: false};
+  }
+  if (!mState.dirty) mState.vals = srv;
+}
+function advanceM() {
+  const n = nArr(endIdx), v = mState.vals;
+  if (v.slice(0, n).every(x => x !== null)) return;
+  for (let k = 1; k < n; k++) {
+    const j = (slotIdx + k) % n;
+    if (v[j] === null) { slotIdx = j; return; }
+  }
+}
+// Jadual mata setiap End: nampak End mana yang sudah dihantar dan menunggu lawan
+function matchTable(p, opp, mid, sent, oppSent, res) {
+  const a = p.acara, t = teams(mid, a), meIdx = t[0] === p.id ? 0 : 1;
+  const mine = mScores(a, mid, p.id), theirs = mScores(a, mid, opp);
+  const rows = Array.from({length: MEND}, (_, e) => {
+    const r = res.ends.find(x => x.e === e);
+    const mineSum = sent[e] ? eSum(mine[e]) : '–';
+    const oppSum = oppSent[e] ? eSum(theirs[e]) : '–';
+    const pts = r ? (meIdx === 0 ? r.ra : r.rb) : '';
+    const st = r ? '' : (sent[e] && oppSent[e] && e === MEND - 1 ? 'seri, ulang' : (sent[e] && !oppSent[e] ? 'menunggu lawan' : (!sent[e] && oppSent[e] ? 'menunggu anda' : '')));
+    return `<tr><td>E${e + 1}</td><td class="num">${mineSum}</td><td class="num">${oppSum}</td><td class="num"><b>${pts}</b> <span class="muted">${st}</span></td></tr>`;
+  }).join('');
+  return `<div style="overflow-x:auto;margin-top:10px"><table>
+    <tr><th>End</th><th class="num">Anda</th><th class="num">Lawan</th><th class="num">Mata</th></tr>${rows}
+  </table></div>`;
+}
+
+function matchEntryHTML(p, mid) {
+  const a = p.acara;
+  const t = teams(mid, a);
+  const opp = t[0] === p.id ? t[1] : t[0];
+  if (!opp) return `<div class="card"><div class="title">16 Terbaik</div><p class="muted">Menunggu lawan anda.</p></div>`;
+  if (slotIdx >= MARR) slotIdx = 0;
+  {
+    const s0 = mSent(a, mid, p.id);
+    const fo = s0.findIndex(x => !x);
+    const open = fo < 0 ? MEND - 1 : fo;
+    if (endIdx > open) endIdx = open;
+  }
+  syncM(p, mid);
+  const sent = mSent(a, mid, p.id);
+  const oppSent = mSent(a, mid, opp);
+  const decided = !!matchResult(a, mid, t).winner;
+  const locked = sent[endIdx] || decided;
+  const vals = mState.vals;
+  const complete = vals.slice(0, nArr(endIdx)).every(v => v !== null);
+  const res = matchResult(a, mid, t);
+  const myPts = t[0] === p.id ? res.pts[0] : res.pts[1];
+  const oppPts = t[0] === p.id ? res.pts[1] : res.pts[0];
+  const w = winner(mid, a);
+  return `
+    <div class="card">
+      <div class="row"><strong>${esc(p.name)}</strong><span class="pill">Lawan: ${esc(nameOf(opp))}</span></div>
+      <div class="chips">${Array.from({length: MEND}, (_, i) => `<button class="chip" data-mend="${i}" ${i > openEnd(sent) ? 'disabled' : ''} aria-pressed="${i === endIdx}">End ${i+1}${sent[i] ? ' ✓' : ''}</button>`).join('')}</div>
+      <div class="slots s3" style="grid-template-columns:repeat(${nArr(endIdx)},1fr);max-width:${nArr(endIdx) === 1 ? 90 : 300}px">${vals.slice(0, nArr(endIdx)).map((v, j) => `<button class="slot ${j === slotIdx ? 'sel' : ''}" data-mslot="${j}" ${locked ? 'disabled' : ''}>${label(v)}</button>`).join('')}</div>
+      <div class="keys">${KEYS.map(k => `<button data-mk="${k}" ${locked ? 'disabled' : ''}>${k}</button>`).join('')}</div>
+      <div class="row" style="margin-top:10px">
+        <button class="chip" data-mclear="1" ${locked ? 'disabled' : ''}>Padam anak panah</button>
+        <span class="muted">End ini: ${endTotal(vals)} mata anak panah</span>
+      </div>
+      <button class="btn gold" id="btnMHantar" ${locked || !complete ? 'disabled' : ''}>${locked ? `End ${endIdx+1} sudah dihantar` : `Hantar End ${endIdx+1}`}</button>
+      <div class="muted" style="margin-top:6px">${decided ? 'Perlawanan sudah tamat.' : sent[endIdx] && !oppSent[endIdx] ? 'Menunggu lawan hantar End ' + (endIdx + 1) + '.' : !sent[endIdx] && oppSent[endIdx] ? 'Lawan sudah hantar End ' + (endIdx + 1) + '.' : complete ? '' : 'Isi ' + nArr(endIdx) + ' anak panah sebelum menghantar.'}</div>
+    </div>
+    <div class="card">
+      <div class="row" style="align-items:flex-end">
+        <div><div class="muted">Mata anda</div><div class="big">${myPts}</div><div class="muted">End dihantar: ${sent.filter(Boolean).length}/${MEND}</div></div>
+        <div style="text-align:right"><div class="muted">Mata lawan</div><div class="big">${oppPts}</div><div class="muted">End dihantar: ${oppSent.filter(Boolean).length}/${MEND}</div></div>
+      </div>
+      ${matchTable(p, opp, mid, sent, oppSent, res)}
+      <div class="muted" style="margin-top:8px">Menang setiap End: 2 mata · seri: 1 mata · kalah: 0. End 6 (1 anak panah): menang 1 mata, seri diulang. Pemenang ialah yang capai ${MWIN} mata dahulu.</div>
+      ${w ? `<div class="pill" style="margin-top:8px">Pemenang: ${esc(nameOf(w))}</div>` : ''}
+    </div>`;
+}
+async function sendMatchEnd(p, mid) {
+  const a = p.acara, e = endIdx;
+  const sc = (((mData(a, mid).scores || {})[p.id]) || []).slice();
+  while (sc.length < MFLAT) sc.push(null);
+  const sent = mSent(a, mid, p.id).slice();
+  if (sent[e] || mState.vals.slice(0, nArr(e)).some(v => v === null)) return;
+  mState.vals.forEach((v, j) => { sc[e*MARR + j] = v; });
+  sent[e] = true;
+  const t = teams(mid, a);
+  const oppId = t[0] === p.id ? t[1] : t[0];
+  const payloadScores = {[p.id]: sc}, payloadSent = {[p.id]: sent};
+  if (e === MEND - 1 && oppId && mSent(a, mid, oppId)[e]) {
+    const oppSc = (((mData(a, mid).scores || {})[oppId]) || []).slice();
+    while (oppSc.length < MFLAT) oppSc.push(null);
+    const oppSent = mSent(a, mid, oppId).slice();
+    if (sc[e*MARR] === oppSc[e*MARR]) {
+      // Seri End 6: kosongkan End 6 kedua-dua pihak supaya ulang semula
+      sc[e*MARR] = null; sent[e] = false;
+      oppSc[e*MARR] = null; oppSent[e] = false;
+      payloadScores[oppId] = oppSc; payloadSent[oppId] = oppSent;
+      showErr('Seri End 6. Kedua-dua pemanah perlu ulang End 6.');
+    }
+  }
+  try {
+    await COL.matches.doc(a + '_' + mid).set({
+      acara: a, mid, a: t[0], b: t[1],
+      scores: payloadScores, sent: payloadSent
+    }, {merge: true});
+    mState.dirty = false;
+    if (e < MEND - 1) endIdx = e + 1;
+    slotIdx = 0;
+    render();
+  } catch (err) { showErr('Gagal hantar End perlawanan: ' + err.message); }
+}
+
+// Admin: lihat dan betulkan markah setiap anak panah perlawanan
+async function adminSetMatch(a, mid, pid, e, j, val) {
+  const f = (((mData(a, mid).scores || {})[pid]) || []).slice();
+  while (f.length < MFLAT) f.push(null);
+  const oldM = f[e*MARR + j] ?? null;
+  f[e*MARR + j] = val;
+  const sent = mSent(a, mid, pid).slice();
+  sent[e] = Array.from({length: nArr(e)}, (_, k) => f[e*MARR + k]).every(x => x !== null);
+  const t = teams(mid, a);
+  try {
+    await COL.matches.doc(a + '_' + mid).set({
+      acara: a, mid, a: t[0], b: t[1], scores: {[pid]: f}, sent: {[pid]: sent}
+    }, {merge: true});
+  logAct('Edit anak panah perlawanan', {peserta: (byId(pid) || {}).name, perlawanan: mid, end: e + 1, anak: j + 1, dari: oldM, ke: val});
+  } catch (err) { showErr('Gagal simpan markah perlawanan: ' + err.message); }
+}
+function adminMatchHTML(a) {
+  const opts = [];
+  ROUNDS_ALL.forEach(rd => {
+    for (let i = 0; i < rd.n; i++) {
+      const mid = `${rd.key}-${i}`, t = teams(mid, a);
+      if (t[0] && t[1]) opts.push({mid, text: `${rd.label} · ${nameOf(t[0])} v ${nameOf(t[1])}`});
+    }
+  });
+  if (!opts.length) return '';
+  if (!adminMid || !opts.some(o => o.mid === adminMid)) adminMid = opts[0].mid;
+  const t = teams(adminMid, a);
+  const res = matchResult(a, adminMid, t);
+  const A = mScores(a, adminMid, t[0]), B = mScores(a, adminMid, t[1]);
+  const cell = (pid, e, j, v) => `<button class="mcell" data-medit="${adminMid}|${pid}|${e}|${j}">${label(v)}</button>`;
+  const rows = Array.from({length: MEND}, (_, e) => `
+    <tr>
+      <td>End ${e+1}</td>
+      <td>${Array.from({length: nArr(e)}, (_, j) => cell(t[0], e, j, A[e][j])).join('')}<span class="muted"> ${eSum(A[e])}</span></td>
+      <td>${Array.from({length: nArr(e)}, (_, j) => cell(t[1], e, j, B[e][j])).join('')}<span class="muted"> ${eSum(B[e])}</span></td>
+    </tr>`).join('');
+  return `
+    <div class="card" style="margin-top:12px">
+      <div class="title">Markah perlawanan (Admin)</div>
+      <select id="mpick">${opts.map(o => `<option value="${o.mid}" ${o.mid === adminMid ? 'selected' : ''}>${esc(o.text)}</option>`).join('')}</select>
+      <div class="row" style="margin:8px 0"><span class="muted">${esc(nameOf(t[0]))}: ${res.pts[0]} mata</span><span class="muted">${esc(nameOf(t[1]))}: ${res.pts[1]} mata</span></div>
+      <div style="overflow-x:auto"><table>
+        <tr><th>End</th><th>${esc(nameOf(t[0]))}</th><th>${esc(nameOf(t[1]))}</th></tr>
+        ${rows}
+      </table></div>
+      <p class="hint">Tekan mana-mana anak panah untuk isi atau betulkan. Kosongkan dengan membiarkan ruang kosong. Perubahan disimpan serta-merta.</p>
+    </div>`;
+}
+
+// 16 scorecard peserta terakhir: kad setiap peserta dengan End dan 3 anak panah
+function seedCardsHTML(a) {
+  const b = brk(a);
+  if (!b.seeds) return '';
+  const cards = b.seeds.map((pid, i) => {
+    const p = byId(pid);
+    const mid = myMatch(a, pid);
+    if (!p || !mid) return '';
+    const t = teams(mid, a);
+    const meIdx = t[0] === pid ? 0 : 1;
+    const opp = t[1 - meIdx];
+    const res = matchResult(a, mid, t);
+    const mine = mScores(a, mid, pid), theirs = mScores(a, mid, opp || pid);
+    const sent = mSent(a, mid, pid);
+    const w = winner(mid, a);
+    const rd = ROUNDS.find(r => r.key === mid.split('-')[0]);
+    const status = !w ? 'Aktif' : w === pid ? (mid.startsWith('f-') ? 'Juara' : 'Menang') : 'Tersingkir';
+    return `<div class="sc sc-seed">
+      <div class="sc-head">
+        <div class="sc-rank">${i + 1}</div>
+        <div class="sc-name">
+          <div class="sc-n">${esc(p.name)}</div>
+          <div class="muted">${esc(rd.label)} · lawan: ${esc(nameOf(opp) || 'TBD')}</div>
+        </div>
+        <div class="sc-tot"><div class="muted">Mata</div><div class="big">${res.pts[meIdx]} – ${res.pts[1 - meIdx]}</div><span class="pill">${status}</span></div>
+      </div>
+      <div class="sc-ends">
+        ${mine.map((e, ei) => `<div class="sc-end ${sent[ei] ? 'done' : ''}">
+          <div class="sc-no">E${ei + 1}</div>
+          <div class="sc-arrows">${e.map(v => `<span class="sc-a ${v === 7 ? 'x7' : ''}">${label(v)}</span>`).join('')}</div>
+          <div class="sc-sum">${eSum(e)} : ${eSum(theirs[ei])}</div>
+        </div>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+  return `<div class="round-h">16 Scorecard Peserta Terakhir</div>${cards}`;
+}
+
+function bracketHTML(a, adminMode) {
+  const W = 150, H = 62, GAP = 14, COLW = 178, TOPPAD = 26;
+  const colH = 8 * (H + GAP) + TOPPAD;
+  const pos = {};
+  let boxes = '', svg = '';
+  ROUNDS.forEach((rd, r) => {
+    const sp = (H + GAP) * Math.pow(2, r);
+    for (let i = 0; i < rd.n; i++) {
+      const mid = `${rd.key}-${i}`;
+      const x = r * COLW, y = TOPPAD + (i + 0.5) * sp - H / 2;
+      pos[mid] = {x, y};
+      const tm = teams(mid, a), w = winner(mid, a);
+      const res = matchResult(a, mid, tm);
+      const row = (id, idx) => {
+        if (!id) return `<button class="bk-row tbd" disabled>Menunggu</button>`;
+        const pts = res.pts[idx];
+        const score = (res.ends.length) ? `<span>${pts}</span>` : '';
+        return `<button class="bk-row ${w === id ? 'won' : ''}" data-win="${mid}|${id}" ${adminMode ? '' : 'disabled'}><span class="bk-n">${esc(nameOf(id))}</span>${score}</button>`;
+      };
+      boxes += `<div class="bk-box" style="left:${x}px;top:${y}px;width:${W}px;height:${H}px">${row(tm[0], 0)}${row(tm[1], 1)}</div>`;
+    }
+  });
+  ROUNDS.slice(0, -1).forEach((rd, r) => {
+    for (let i = 0; i < rd.n; i++) {
+      const s1 = pos[`${rd.key}-${i}`];
+      const s2 = pos[`${ROUNDS[r+1].key}-${Math.floor(i / 2)}`];
+      const x1 = s1.x + W, y1 = s1.y + H / 2, xm = x1 + (COLW - W) / 2;
+      const x2 = s2.x, y2 = s2.y + H / 2;
+      svg += `<path fill="none" stroke="#8a6414" stroke-width="2" d="M${x1} ${y1} H${xm} V${y2} H${x2}"/>`;
+    }
+  });
+  // Perebutan tempat 3 & 4 (kalah separuh akhir)
+  {
+    const tyY = pos['f-0'].y + H + 46, tx = 3 * COLW;
+    const tpm = 'tp-0', tt = teams(tpm, a), tw = winner(tpm, a), tr = matchResult(a, tpm, tt);
+    const trow = (id, idx) => {
+      if (!id) return `<button class="bk-row tbd" disabled>Menunggu</button>`;
+      const score = tr.ends.length ? `<span>${tr.pts[idx]}</span>` : '';
+      return `<button class="bk-row ${tw === id ? 'won' : ''}" data-win="${tpm}|${id}" ${adminMode ? '' : 'disabled'}><span class="bk-n">${esc(nameOf(id))}</span>${score}</button>`;
+    };
+    boxes += `<div class="bk-lbl" style="left:${tx}px;top:${tyY - 20}px">PERINGKAT 3 &amp; 4</div>`;
+    boxes += `<div class="bk-box" style="left:${tx}px;top:${tyY}px;width:${W}px;height:${H}px">${trow(tt[0], 0)}${trow(tt[1], 1)}</div>`;
+  }
+  const labels = ROUNDS.map((rd, r) => `<div class="bk-lbl" style="left:${r*COLW}px">${rd.label.toUpperCase()}</div>`).join('');
+  const champ = winner('f-0', a);
+  return `
+    ${champ ? `<div class="card" style="text-align:center;border-color:var(--gold)"><div class="muted">JUARA</div><div class="big" style="font-size:26px">${esc(nameOf(champ))}</div></div>` : ''}
+    <div class="bk-wrap"><div class="bk" style="width:${4*COLW}px;height:${colH}px">
+      ${labels}
+      <svg width="${4*COLW}" height="${colH}">${svg}</svg>
+      ${boxes}
+    </div></div>
+    <p class="hint">Angka pada setiap pasukan ialah mata perlawanan. Geser ke kiri dan kanan untuk melihat semua pusingan.</p>`;
+}
+
+async function janaDemo() {
+  const a = acara;
+  const sedia = MAX_PER_ACARA - countAcara(a);
+  if (sedia <= 0) { showErr(`Acara ${a} sudah ada ${MAX_PER_ACARA} peserta.`); return; }
+  if (!confirm(`Jana ${sedia} peserta ujian untuk ${a}? Markah rawak akan diisi untuk 10 End.`)) return;
+  const used = new Set(players.filter(p => p.acara === a).map(p => p.name));
+  const names = DEMO_NAMES.filter(n => !used.has(n));
+  const free = freeBadges(a);
+  const stamp = Date.now().toString(36);
+  const batch = fdb.batch();
+  for (let i = 0; i < sedia && i < names.length && i < free.length; i++) {
+    const id = 'd' + stamp + i;
+    batch.set(COL.players.doc(id), {
+      name: names[i], acara: a, group: free[i], pinHash: await hashPin(id, '0000'),
+      ends: Array.from({length: FLAT}, () => randScore()), sent: Array(ENDS).fill(true),
+      demo: true, createdAt: TS()
+    });
+  }
+  try { await batch.commit(); }
+  catch (err) { showErr('Gagal jana data ujian: ' + err.message); }
+}
+
+async function padamDemo() {
+  const list = players.filter(p => p.acara === acara && p.demo);
+  if (!list.length) { showErr('Tiada data ujian dalam ' + acara + '.'); return; }
+  if (!confirm(`Padam ${list.length} peserta ujian dalam ${acara}?`)) return;
+  if (list.some(p => p.id === adminPick)) adminPick = null;
+  const batch = fdb.batch();
+  list.forEach(p => batch.delete(COL.players.doc(p.id)));
+  try { await batch.commit(); }
+  catch (err) { showErr('Gagal padam data ujian: ' + err.message); }
+}
+
+// Reset data perlawanan: padam markah perlawanan dan keputusan bracket.
+// Kelayakan (rekod 10 End) tidak disentuh. Jika unlock = true, seeding juga dibuka semula.
+async function resetPerlawanan(a, unlock) {
+  const msg = unlock
+    ? `Buka semula kunci ${a}? Semua markah perlawanan dan keputusan bracket akan dipadam. Kelayakan tidak terjejas.`
+    : `Reset data perlawanan ${a}? Semua markah perlawanan dan keputusan bracket akan dipadam. Seeding kekal.`;
+  if (!confirm(msg)) return;
+  const ids = Object.keys(matches).filter(k => k.startsWith(a + '_'));
+  try {
+    const batch = fdb.batch();
+    ids.forEach(id => batch.delete(COL.matches.doc(id)));
+    await batch.commit();
+    await COL.bracket.doc(a).set({seeds: unlock ? null : brk(a).seeds, win: {}, time: {}});
+    adminMid = null;
+    logAct(unlock ? 'Buka semula kunci' : 'Reset data perlawanan', {acara: a});
+  } catch (err) { showErr('Gagal reset perlawanan: ' + err.message); }
+}
+
+function ringkasHTML(a) {
+  const list = players.filter(p => p.acara === a);
+  if (!list.length) return '';
+  if (!ringkasPid || !list.some(p => p.id === ringkasPid)) ringkasPid = list[0].id;
+  const p = byId(ringkasPid);
+  const rows = Array.from({length: ENDS}, (_, e) => {
+    const st = endStats(p, e);
+    const isT = st && st.mode === 'total';
+    return `<tr>
+      <td>End ${e + 1}</td>
+      <td><input id="rt${e}" type="number" min="0" max="42" inputmode="numeric" value="${isT ? st.t : ''}" style="width:90px"></td>
+      <td><input id="rs${e}" type="number" min="0" max="6" inputmode="numeric" value="${isT ? st.s7 : ''}" style="width:70px"></td>
+      <td class="muted">${!st ? 'Belum' : (isT ? 'Jumlah' : 'Anak panah')}</td>
+    </tr>`;
+  }).join('');
+  return `<div class="card">
+    <div class="title">Markah ringkas (jumlah per End)</div>
+    <p class="muted">Untuk peserta yang tidak isi setiap anak panah. Jumlah maksimum 42 setiap End. Jumlah 7 ialah bilangan anak panah yang kena 7 (0 hingga 6). Kosongkan ruang Jumlah untuk tidak mengubah End tersebut.</p>
+    <label for="rsPlayer">Peserta</label>
+    <select id="rsPlayer">${list.map(x => `<option value="${x.id}" ${x.id === ringkasPid ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select>
+    <div style="overflow-x:auto"><table>
+      <tr><th>End</th><th>Jumlah</th><th>Jumlah 7</th><th>Status</th></tr>${rows}
+    </table></div>
+    <button class="btn" id="btnRingkasSave">Simpan markah ringkas</button>
+    <div class="msg" id="msgRingkas"></div>
+  </div>`;
+}
+
+async function adminSetSlot(p, e, j, val) {
+  const flat = (p.ends || []).slice();
+  while (flat.length < FLAT) flat.push(null);
+  const oldV = (p.ends || [])[e * ARROWS + j] ?? null;
+  flat[e * ARROWS + j] = val;
+  const etA = (p.endTotals || Array(ENDS).fill(null)).slice(); etA[e] = null;
+  const esA = (p.endSevens || Array(ENDS).fill(null)).slice(); esA[e] = null;
+  const sentA = sentOf(p).slice();
+  sentA[e] = flat.slice(e * ARROWS, e * ARROWS + ARROWS).every(v => v !== null);
+  try { await COL.players.doc(p.id).update({ends: flat, endTotals: etA, endSevens: esA, sent: sentA}); logAct('Edit anak panah', {peserta: p.name, end: e + 1, anak: j + 1, dari: oldV, ke: val}); }
+  catch (err) { showErr('Gagal simpan markah: ' + err.message); }
+}
+
+async function setBracket(a, patch) {
+  const cur = brk(a);
+  const next = {seeds: cur.seeds, win: cur.win, time: cur.time, ...patch};
+  try { await COL.bracket.doc(a).set(next); }
+  catch (err) { showErr('Gagal simpan bracket: ' + err.message); }
+}
+
+function scoringPlayer() {
+  if (tab === 'admin') return adminOk && adminPick ? byId(adminPick) : null;
+  if (tab === 'peserta') return me ? byId(me) : null;
+  if (tab === 'markah') return markahPid ? byId(markahPid) : null;
+  return null;
+}
+
+// ================= ACARA KLIK =================
+function setDrawer(open) {
+  $('tabs').classList.toggle('open', open);
+  $('drawerBg').classList.toggle('show', open);
+  $('menuBtn').setAttribute('aria-expanded', String(open));
+}
+$('menuBtn').addEventListener('click', () => setDrawer(!$('tabs').classList.contains('open')));
+$('drawerBg').addEventListener('click', () => setDrawer(false));
+$('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  tab = b.dataset.tab; setDrawer(false); render();
+});
+
+$('app').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b || b.disabled) return;
+  const id = b.id;
+
+  if (id === 'btnDaftar') return doRegister();
+  if (id === 'btnLogin') return doLogin();
+  if (id === 'btnLogout') { doLogoutAll(false); return; }
+  if (id === 'btnHantar') return sendEnd(scoringPlayer());
+
+  if (b.dataset.board !== undefined) { board = b.dataset.board; render(); return; }
+  if (id === 'btnCetak') { $('cetak').innerHTML = cetakHTML(); window.print(); return; }
+  if (id === 'btnPanelPeserta') { location.hash = 'peserta'; return; }
+  if (id === 'btnGate') {
+    if (Date.now() < gateLock) return;
+    const h = await hashGate($('gpw').value);
+    if (h === gateHash) {
+      try { localStorage.setItem('kelayakan_gate', h); } catch (err) {} touchAct();
+      gateTries = 0; render(); return;
+    }
+    gateTries++;
+    if (gateTries >= 5) { gateLock = Date.now() + 60000; gateTries = 0; }
+    $('msgGate').textContent = 'Kata laluan salah.' + (gateLock > Date.now() ? ' Cuba lagi selepas 60 saat.' : '');
+    if (gateLock > Date.now()) render();
+    return;
+  }
+  if (id === 'btnSetGate') {
+    const pw = $('gatePw').value.trim();
+    if (pw.length < 8) { $('msgGate2').textContent = 'Kata laluan mesti sekurang-kurangnya 8 aksara.'; return; }
+    try {
+      await COL.settings.doc('gate').set({hash: await hashGate(pw), at: TS()});
+      logAct('Tetapkan kata laluan pertandingan', {});
+      $('msgGate2').textContent = 'Disimpan. Peserta perlu guna kata laluan baharu.';
+    } catch (err) { $('msgGate2').textContent = 'Gagal simpan: ' + err.message; }
+    return;
+  }
+  if (id === 'btnGateDel') {
+    try { await COL.settings.doc('gate').delete(); logAct('Buang kata laluan pertandingan', {}); } catch (err) { showErr(err.message); }
+    return;
+  }
+  if (id === 'btnKeAdmin') { location.hash = 'admin'; return; }
+  if (id === 'btnSaveEvent') {
+    const data = {title: $('evTitle').value.trim(), tarikh: $('evTarikh').value.trim(), tempat: $('evTempat').value.trim(), anjuran: $('evAnjur').value.trim()};
+    try { await COL.settings.doc('event').set(data); $('msgEvent').textContent = 'Maklumat disimpan.'; }
+    catch (err) { $('msgEvent').textContent = 'Gagal simpan: ' + err.message; }
+    return;
+  }
+  if (id === 'btnLogoDel') { try { await COL.settings.doc('logo').delete(); } catch (err) { showErr(err.message); } return; }
+
+  // Admin
+  if (id === 'btnAdminLogin') {
+    const em = $('aemel').value.trim(), pw = $('apin').value;
+    if (!em) { $('msgAdmin').textContent = 'Sila masukkan e-mel admin.'; return; }
+    try { await auth.signInWithEmailAndPassword(em, pw); }
+    catch (err) { $('msgAdmin').textContent = 'Log masuk gagal. Semak e-mel dan kata laluan.'; }
+    return;
+  }
+  if (id === 'btnAdminLogout') { adminPick = null; await auth.signOut(); return; }
+  if (id === 'btnPosterDel') { try { await COL.settings.doc('poster').delete(); } catch (err) { showErr(err.message); } return; }
+  if (id === 'btnAdd') {
+    const nm = $('anm').value.trim();
+    const pn = $('apn').value.trim();
+    const msg = $('msgAdd');
+    if (!nm) { msg.textContent = 'Sila isi nama.'; return; }
+    if (!/^\d{4}$/.test(pn)) { msg.textContent = 'PIN mesti 4 digit.'; return; }
+    if (countAcara(acara) >= MAX_PER_ACARA) { msg.textContent = 'Acara sudah penuh.'; return; }
+    const nid = 'a' + Date.now().toString(36);
+    try {
+      await COL.players.doc(nid).set({name: nm, acara, group: nextGroup(acara), pinHash: await hashPin(nid, pn),
+        ends: Array(FLAT).fill(null), sent: Array(ENDS).fill(false), createdAt: TS()});
+      logAct('Tambah peserta', {peserta: nm, acara});
+      render();
+    } catch (err) { msg.textContent = 'Gagal tambah: ' + err.message; }
+    return;
+  }
+  if (id === 'btnRingkasSave') {
+    const p = byId(ringkasPid); if (!p) return;
+    const msg = $('msgRingkas');
+    const endTotals = [...(p.endTotals || Array(ENDS).fill(null))];
+    const endSevens = [...(p.endSevens || Array(ENDS).fill(null))];
+    const ends = (p.ends || []).slice(); while (ends.length < FLAT) ends.push(null);
+    const sent = sentOf(p).slice();
+    const changes = [];
+    for (let e = 0; e < ENDS; e++) {
+      const tv = $('rt' + e).value.trim(), sv = $('rs' + e).value.trim();
+      if (tv === '') continue;
+      const t = +tv, s7 = sv === '' ? 0 : +sv;
+      if (!Number.isInteger(t) || t < 0 || t > 42 || !Number.isInteger(s7) || s7 < 0 || s7 > 6) {
+        msg.textContent = `End ${e + 1}: Jumlah 0 hingga 42 dan Jumlah 7 0 hingga 6.`; return;
+      }
+      changes.push({end: e + 1, dari: (endStats(p, e) || {}).t ?? null, ke: t});
+      endTotals[e] = t; endSevens[e] = s7;
+      for (let j = 0; j < ARROWS; j++) ends[e * ARROWS + j] = null;
+      sent[e] = true;
+    }
+    try {
+      await COL.players.doc(p.id).update({endTotals, endSevens, ends, sent});
+      msg.textContent = 'Disimpan.';
+      changes.forEach(c => logAct('Markah ringkas', {peserta: p.name, end: c.end, dari: c.dari, ke: c.ke}));
+    } catch (err) { msg.textContent = 'Gagal simpan: ' + err.message; }
+    return;
+  }
+  if (id === 'btnLogLoad') { try { await muatSemuaLog(); } catch (err) { $('logList').textContent = 'Gagal muat log: ' + err.message; } return; }
+  if (id === 'btnSubList') { try { await senaraiAdmin(); } catch (err) { $('subList').textContent = 'Gagal: ' + err.message; } return; }
+  if (id === 'btnTambahSub') {
+    const em = $('saEmel').value.trim(), pw = $('saPw').value;
+    if (!em) { $('msgSub').textContent = 'Masukkan e-mel subadmin.'; return; }
+    if (pw.length < 8) { $('msgSub').textContent = 'Kata laluan sementara mesti 8 aksara.'; return; }
+    try {
+      await tambahSubadmin(em, pw);
+      $('msgSub').textContent = 'Subadmin ditambah. Beri kata laluan sementara kepada mereka.';
+      $('saEmel').value = ''; $('saPw').value = '';
+      await senaraiAdmin();
+    } catch (err) { $('msgSub').textContent = 'Gagal: ' + err.message; }
+    return;
+  }
+  if (b.dataset.subdel !== undefined) {
+    if (!confirm('Buang akses admin ini?')) return;
+    try { await buangAdmin(b.dataset.subdel, b.dataset.subemail); await senaraiAdmin(); }
+    catch (err) { $('msgSub').textContent = 'Gagal: ' + err.message; }
+    return;
+  }
+  if (id === 'btnEksport') {
+    try { const n = await eksportData(); $('msgBackup').textContent = 'Eksport siap: ' + n + ' peserta.'; }
+    catch (err) { $('msgBackup').textContent = 'Gagal eksport: ' + err.message; }
+    return;
+  }
+  if (id === 'btnDemo') return janaDemo();
+  if (id === 'btnPadamDemo') return padamDemo();
+  if (id === 'btnKunci') {
+    const st = shootoffStatus(acara);
+    if (!st.ok) { showErr(st.msg); return; }
+    const top = seedList(acara).slice(0, TOP);
+    if (top.length < TOP) return;
+    logAct('Kunci 16 terbaik', {acara});
+    return setBracket(acara, {seeds: top.map(r => r.p.id), win: {}});
+  }
+  if (id === 'btnBuka') return resetPerlawanan(acara, true);
+  if (id === 'btnResetPerlawanan') return resetPerlawanan(acara, false);
+  if (b.dataset.win !== undefined) {
+    if (!adminOk) return;
+    const [mid, pid] = b.dataset.win.split('|');
+    logAct('Pemenang perlawanan', {perlawanan: mid, peserta: nameOf(pid)});
+    const w = {...brk(acara).win, [mid]: pid};
+    return setBracket(acara, {win: w});
+  }
+  if (b.dataset.adminNama !== undefined) {
+    const p = byId(b.dataset.adminNama);
+    const baru = prompt('Nama baharu untuk ' + p.name + ':', p.name);
+    if (baru === null) return;
+    const nb = baru.trim();
+    if (!nb || nb === p.name) return;
+    const namaLama = p.name;
+    try {
+      await COL.players.doc(p.id).update({name: nb});
+      logAct('Tukar nama peserta', {peserta: nb, nama_lama: namaLama, nama_baru: nb});
+    } catch (err) { showErr('Gagal tukar nama: ' + err.message); }
+    return;
+  }
+  if (b.dataset.adminEdit !== undefined) { adminPick = b.dataset.adminEdit; render(); return; }
+  if (b.dataset.adminPin !== undefined) {
+    const p = byId(b.dataset.adminPin);
+    const pn = prompt(`PIN baharu untuk ${p.name} (4 digit):`);
+    if (pn && /^\d{4}$/.test(pn.trim())) {
+      try { await COL.players.doc(p.id).update({pinHash: await hashPin(p.id, pn.trim())}); logAct('Tukar PIN peserta', {peserta: p.name}); }
+      catch (err) { showErr(err.message); }
+    } else if (pn !== null) alert('PIN mesti 4 digit.');
+    return;
+  }
+  if (b.dataset.adminDel !== undefined) {
+    const p = byId(b.dataset.adminDel);
+    if (confirm(`Padam ${p.name} dan semua markahnya?`)) {
+      if (adminPick === p.id) adminPick = null;
+      logAct('Padam peserta', {peserta: p.name, acara: p.acara});
+      try { await COL.players.doc(p.id).delete(); } catch (err) { showErr(err.message); }
+    }
+    return;
+  }
+
+  if (b.dataset.medit !== undefined) {
+    if (!adminOk) return;
+    const [mid, pid, e, j] = b.dataset.medit.split('|');
+    const cur = label(mScores(acara, mid, pid)[+e][+j]);
+    const inp = prompt('Markah anak panah: 0-7, M untuk 0, atau kosongkan', cur === '–' ? '' : cur);
+    if (inp === null) return;
+    const s = inp.trim().toUpperCase();
+    let val = null;
+    if (s === 'M') val = 0;
+    else if (/^[0-7]$/.test(s)) val = +s;
+    else if (s !== '') { alert('Masukkan 0 hingga 7, M, atau kosongkan.'); return; }
+    return adminSetMatch(acara, mid, pid, +e, +j, val);
+  }
+  if (b.dataset.mkmode !== undefined) { markahMode = b.dataset.mkmode; render(); return; }
+  if (b.dataset.mtsend !== undefined) {
+    const p = byId(markahPid);
+    if (!p) return;
+    const e = +b.dataset.mtsend;
+    const sentM = sentOf(p);
+    if (sentM[e] || e !== openEnd(sentM)) return;
+    const v = ($('mt' + e) ? $('mt' + e).value.trim() : '');
+    const t = +v;
+    if (v === '' || !Number.isInteger(t) || t < 0 || t > 42) { showErr(`End ${e + 1}: masukkan jumlah 0 hingga 42.`); return; }
+    const endTotals = [...(p.endTotals || Array(ENDS).fill(null))]; endTotals[e] = t;
+    const endSevens = [...(p.endSevens || Array(ENDS).fill(null))]; endSevens[e] = 0;
+    const ends = (p.ends || []).slice(); while (ends.length < FLAT) ends.push(null);
+    for (let j = 0; j < ARROWS; j++) ends[e * ARROWS + j] = null;
+    const sentN = sentM.slice(); sentN[e] = true;
+    try {
+      await COL.players.doc(p.id).update({endTotals, endSevens, ends, sent: sentN});
+      logAct('Hantar jumlah End', {peserta: p.name, end: e + 1, ke: t});
+    } catch (err) { showErr('Gagal hantar: ' + err.message); }
+    return;
+  }
+  if (b.dataset.mmode !== undefined) { markahMode = b.dataset.mmode; render(); return; }
+  if (b.dataset.tsend !== undefined) {
+    const p = scoringPlayer();
+    if (p) await sendTotalEnd(p, +b.dataset.tsend);
+    return;
+  }
+  if (b.dataset.so !== undefined) {
+    const p = byId(me);
+    if (!p || soVal(p.acara, p.id) !== null) return;
+    const v = b.dataset.so === 'M' ? 0 : +b.dataset.so;
+    try { await COL.matches.doc('so_' + p.acara).set({acara: p.acara, type: 'so', scores: {[p.id]: v}}, {merge: true}); }
+    catch (err) { showErr('Gagal hantar shootoff: ' + err.message); }
+    return;
+  }
+  if (id === 'btnSoReset') {
+    try { await COL.matches.doc('so_' + acara).delete(); }
+    catch (err) { showErr('Gagal reset shootoff: ' + err.message); }
+    return;
+  }
+  if (id === 'btnMHantar') { const p = scoringPlayer(); if (p && mState.mid) sendMatchEnd(p, mState.mid); return; }
+  if (b.dataset.mend !== undefined) {
+    const pm = scoringPlayer();
+    if (pm && mState.mid && +b.dataset.mend > openEnd(mSent(pm.acara, mState.mid, pm.id))) return;
+    if (mState.dirty && +b.dataset.mend !== endIdx && !confirm('Markah belum dihantar. Tukar End dan buang markah itu?')) return;
+    endIdx = +b.dataset.mend; slotIdx = 0; render(); return;
+  }
+  if (b.dataset.mslot !== undefined) { slotIdx = +b.dataset.mslot; render(); return; }
+  if (b.dataset.mk !== undefined || b.dataset.mclear !== undefined) {
+    const p = scoringPlayer();
+    if (!p || !mState.mid) return;
+    syncM(p, mState.mid);
+    if (mSent(p.acara, mState.mid, p.id)[endIdx]) return;
+    if (b.dataset.mk !== undefined) {
+      mState.vals[slotIdx] = b.dataset.mk === 'M' ? 0 : +b.dataset.mk;
+      advanceM();
+    } else {
+      mState.vals[slotIdx] = null;
+    }
+    mState.dirty = true; render(); return;
+  }
+
+  // Panel markah
+  const p = scoringPlayer();
+  if (!p) return;
+  const admin = tab === 'admin';
+
+  if (b.dataset.end !== undefined) {
+    if (!admin && +b.dataset.end > openEnd(sentOf(p))) return;
+    if (!admin && pState.dirty && +b.dataset.end !== endIdx && !confirm('Markah End ini belum dihantar. Tukar End dan buang markah itu?')) return;
+    endIdx = +b.dataset.end;
+    slotIdx = 0; render(); return;
+  }
+  if (b.dataset.slot !== undefined) { slotIdx = +b.dataset.slot; render(); return; }
+
+  if (b.dataset.key !== undefined) {
+    const k = b.dataset.key, val = k === 'M' ? 0 : +k;
+    if (admin) {
+      await adminSetSlot(p, endIdx, slotIdx, val);
+      return;
+    }
+    syncP(p);
+    if (lockedArrow(p, endIdx)) return;
+    pState.vals[slotIdx] = val;
+    pState.dirty = true;
+    advanceP();
+    render(); return;
+  }
+  if (b.dataset.clear !== undefined) {
+    if (admin) { await adminSetSlot(p, endIdx, slotIdx, null); return; }
+    syncP(p);
+    if (lockedArrow(p, endIdx)) return;
+    pState.vals[slotIdx] = null; pState.dirty = true; render(); return;
+  }
+  if (b.dataset.photoDel !== undefined && admin) {
+    const key = p.id + '_' + endIdx;
+    try { await COL.photos.doc(key).delete(); photoCache[key] = ''; render(); }
+    catch (err) { showErr(err.message); }
+    return;
+  }
+});
+
+$('app').addEventListener('change', async e => {
+  const t = e.target;
+  if (t.id === 'acaraSel') { acara = t.value; render(); return; }
+  if (t.id === 'laneSel') { laneFilter = t.value; $('scList').innerHTML = scorecardList(acara); return; }
+  if (t.id === 'ract') { acara = t.value; return; }
+
+  if (t.id === 'logo') {
+    const f = t.files && t.files[0]; if (!f) return;
+    compressImage(f, 600, 0.92, async url => {
+      try { await COL.settings.doc('logo').set({data: url, at: TS()}); }
+      catch (err) { showErr('Gagal muat naik logo: ' + err.message); }
+    });
+    return;
+  }
+  if (t.id === 'poster') {
+    const f = t.files && t.files[0]; if (!f) return;
+    compressImage(f, 1000, 0.8, async url => {
+      try { await COL.settings.doc('poster').set({data: url, at: TS()}); }
+      catch (err) { showErr('Gagal muat naik poster: ' + err.message); }
+    });
+    return;
+  }
+
+  if (t.id === 'cam') {
+    const f = t.files && t.files[0]; if (!f) return;
+    const admin = tab === 'admin';
+    const p = admin ? byId(adminPick) : scoringPlayer();
+    if (!p) return;
+    compressImage(f, 640, 0.6, async url => {
+      if (admin) {
+        const key = p.id + '_' + endIdx;
+        try { await COL.photos.doc(key).set({data: url, at: TS()}); photoCache[key] = url; render(); }
+        catch (err) { showErr('Gagal simpan gambar: ' + err.message); }
+      } else {
+        pState.photo = url; render();
+      }
+    });
+    return;
+  }
+
+  if (t.dataset.sopick !== undefined) {
+    if (!adminOk) return;
+    try { await COL.matches.doc('so_' + acara).set({acara, type: 'so', pick: t.value || null}, {merge: true}); }
+    catch (err) { showErr('Gagal simpan pilihan: ' + err.message); }
+    return;
+  }
+  if (['logFilter', 'logPesertaSel', 'logTindakanSel', 'logDari', 'logHingga'].includes(t.id)) {
+    if (t.id === 'logFilter') logPilih = t.value;
+    if (t.id === 'logPesertaSel') logPeserta = t.value;
+    if (t.id === 'logTindakanSel') logTindakan = t.value;
+    if (t.id === 'logDari') logDari = t.value;
+    if (t.id === 'logHingga') logHingga = t.value;
+    renderLog(); return;
+  }
+  if (t.id === 'impFail') {
+    const f = t.files && t.files[0]; if (!f) return;
+    if (!confirm('Import data akan menulis ganti peserta, markah, bracket dan tetapan dengan ID yang sama. Teruskan?')) { t.value = ''; return; }
+    try { const n = await importData(f); $('msgBackup').textContent = 'Import siap: ' + n + ' dokumen. Semak Live Result dan Pusingan Penyingkiran.'; }
+    catch (err) { $('msgBackup').textContent = 'Gagal import: ' + err.message; }
+    t.value = '';
+    return;
+  }
+  if (t.id === 'mkPeserta') { markahPid = t.value; ptrOwner = null; render(); return; }
+  if (t.id === 'rsPlayer') { ringkasPid = t.value; render(); return; }
+  if (t.id === 'mpick') { adminMid = t.value; render(); return; }
+  if (t.dataset.time !== undefined) {
+    if (!adminOk) return;
+    const b = brk(acara);
+    return setBracket(acara, {time: {...b.time, [t.dataset.time]: t.value}});
+  }
+
+  if (t.dataset.grp !== undefined) {
+    if (!adminOk) return;
+    const p = byId(t.dataset.grp); const g = t.value;
+    if (takenBadge(p.acara, p.id).has(g)) { alert(`No. Badan ${g} sudah digunakan.`); render(); return; }
+    try { await COL.players.doc(p.id).update({group: g}); }
+    catch (err) { showErr(err.message); }
+  }
+});
+
+// Carian nama scorecard (kemas kini senarai sahaja, supaya fokus kekal pada kotak carian)
+$('app').addEventListener('input', e => {
+  if (e.target.id !== 'carian') return;
+  nameQuery = e.target.value;
+  const el = $('scList');
+  if (el) el.innerHTML = scorecardList(acara);
+});
+
+['click', 'keydown', 'touchstart'].forEach(ev => document.addEventListener(ev, touchAct, {passive: true}));
+setInterval(idleCheck, 60000);
+idleCheck();
+window.addEventListener('hashchange', () => { routeFromHash(); render(); });
+routeFromHash();
+render();
+</script>
+</body>
+</html>
