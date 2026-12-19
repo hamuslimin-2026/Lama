@@ -892,6 +892,7 @@ function adminView() {
 
     <div class="card">
       <div class="title">16 terbaik · ${acara}</div>
+      ${adminRole === 'admin' ? '<button class="btn ghost" id="btnEksportTop" style="margin-bottom:10px">Simpan markah (eksport JSON) sebelum reset</button>' : ''}
       ${shootoffAdminHTML(acara)}
       ${b.seeds
         ? `<p class="muted">Seeding sudah dikunci.</p>
@@ -1858,6 +1859,11 @@ $('app').addEventListener('click', async e => {
     if (!confirm('Buang akses admin ini?')) return;
     try { await buangAdmin(b.dataset.subdel, b.dataset.subemail); await senaraiAdmin(); }
     catch (err) { $('msgSub').textContent = 'Gagal: ' + err.message; }
+    return;
+  }
+  if (id === 'btnEksportTop') {
+    try { const n = await eksportData(); alert('Eksport siap: ' + n + ' peserta. Simpan fail backup-kelayakan.json sebelum reset.'); }
+    catch (err) { alert('Gagal eksport: ' + err.message); }
     return;
   }
   if (id === 'btnEksport') {
